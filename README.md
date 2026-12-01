@@ -37,6 +37,12 @@
 ## Example Video Workflows
 Showcase several typical node combination workflows, focusing on real application scenarios.
 
+- **Wan 2.2 5B image-to-video on an Intel Arc iGPU (UMA)**  
+  - Use case: run Wan 2.2 TI2V-5B on a 31.5 GB unified-memory iGPU with no discrete card
+  - Involved nodes: `UnetLoaderGGUF`, `CLIPLoader` (type=wan), `VAELoader`, `Wan22ImageToVideoLatent`, `ModelSamplingSD3`, `KSampler`, `VAEDecode`, `VHS_VideoCombine`
+  - Process: Z-Image-Turbo still → Wan 2.2 I2V → 832×480 / 33 frames / 20 steps / cfg 7.5 / shift 8.0
+  - [Workflows, launcher and measured motion data](https://github.com/whyissodifficult/wan22-arc140t)
+
 - **Workflow Name**  
   - Use case
   - Involved nodes
