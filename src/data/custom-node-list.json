@@ -534,17 +534,6 @@
       "description": "High-Frequency Detail Sampling based on Res Sampling for ComfyUI"
     },
     {
-      "author": "omar92",
-      "title": "Quality of life Suit:V2",
-      "id": "qol",
-      "reference": "https://github.com/omar92/ComfyUI-QualityOfLifeSuit_Omar92",
-      "files": [
-        "https://github.com/omar92/ComfyUI-QualityOfLifeSuit_Omar92"
-      ],
-      "install_type": "git-clone",
-      "description": "openAI suite, String suite, Latent Tools, Image Tools: These custom nodes provide expanded functionality for image and string processing, latent processing, as well as the ability to interface with models such as ChatGPT/DallE-2.\nNOTE: Currently, this extension does not support the new OpenAI API, leading to compatibility issues."
-    },
-    {
       "author": "lilly1987",
       "title": "simple wildcard for ComfyUI",
       "id": "simle-wildcard",
@@ -11347,17 +11336,6 @@
     },
     {
       "author": "smthemex",
-      "title": "ComfyUI_Diffree",
-      "id": "comfyui_diffree",
-      "reference": "https://github.com/smthemex/ComfyUI_Diffree",
-      "files": [
-        "https://github.com/smthemex/ComfyUI_Diffree"
-      ],
-      "install_type": "git-clone",
-      "description": "using diffree: Text-Guided Shape Free Object Inpainting with Diffusion Model"
-    },
-    {
-      "author": "smthemex",
       "title": "ComfyUI_Stable_Makeup",
       "id": "Stable_Makeup",
       "reference": "https://github.com/smthemex/ComfyUI_Stable_Makeup",
@@ -11463,16 +11441,6 @@
       ],
       "install_type": "git-clone",
       "description": "Long-Duration and High-Resolution Audio-driven Portrait Image Animation,"
-    },
-    {
-      "author": "smthemex",
-      "title": "ComfyUI_OmniParser",
-      "reference": "https://github.com/smthemex/ComfyUI_OmniParser",
-      "files": [
-        "https://github.com/smthemex/ComfyUI_OmniParser"
-      ],
-      "install_type": "git-clone",
-      "description": "Try [a/OmniParser](https://github.com/microsoft/OmniParser) in ComfyUI which a simple screen parsing tool towards pure vision based GUI agent."
     },
     {
       "author": "smthemex",
@@ -12421,16 +12389,6 @@
     },
     {
       "author": "fofr",
-      "title": "ComfyUI-Replicate",
-      "reference": "https://github.com/replicate/comfyui-replicate",
-      "files": [
-        "https://github.com/replicate/comfyui-replicate"
-      ],
-      "install_type": "git-clone",
-      "description": "Run [a/Replicate models](https://replicate.com/explore) in ComfyUI."
-    },
-    {
-      "author": "fofr",
       "title": "ComfyUI-Basic-Auth",
       "reference": "https://github.com/fofr/comfyui-basic-auth",
       "files": [
@@ -12950,17 +12908,6 @@
       ],
       "install_type": "git-clone",
       "description": "Utility custom nodes for special effects, image manipulation and quality of life tools."
-    },
-    {
-      "author": "ruiqutech",
-      "title": "RuiquNodes for ComfyUI",
-      "id": "RuiquNodes",
-      "reference": "https://github.com/ruiqutech/ComfyUI-RuiquNodes",
-      "files": [
-        "https://github.com/ruiqutech/ComfyUI-RuiquNodes"
-      ],
-      "install_type": "git-clone",
-      "description": "Nodes of EvaluateMultiple1, EvaluateMultiple3...\nSupport the execution of any fragment of Python code, generating multiple outputs from multiple inputs."
     },
     {
       "author": "teward",
@@ -14238,17 +14185,6 @@
       ],
       "install_type": "git-clone",
       "description": "Use ComfyUI with RTX Remix to remaster classic games [a/https://github.com/NVIDIAGameWorks/rtx-remix](https://github.com/NVIDIAGameWorks/rtx-remix)"
-    },
-    {
-      "author": "toxicwind",
-      "title": "TTools for ComfyUI",
-      "id": "ttools",
-      "reference": "https://github.com/toxicwind/ComfyUI-TTools",
-      "files": [
-        "https://github.com/toxicwind/ComfyUI-TTools"
-      ],
-      "install_type": "git-clone",
-      "description": "Text Randomization and Formatting, JSON Extraction and Processing, SD3 Resolution Solver"
     },
     {
       "author": "Yanick112",
@@ -17775,26 +17711,6 @@
       "description": "A ComfyUI node for transforming images into descriptive text using templated visual question answering. Leverages Hugging Face's VQA models with transformers"
     },
     {
-      "author": "Alex Genovese",
-      "title": "Huggingface Api Serverless",
-      "reference": "https://github.com/alexgenovese/ComfyUI_HF_Servelress_Inference",
-      "files": [
-        "https://github.com/alexgenovese/ComfyUI_HF_Servelress_Inference"
-      ],
-      "install_type": "git-clone",
-      "description": "Huggingface Api Serverless request"
-    },
-    {
-      "author": "Alex Genovese",
-      "title": "ComfyUI UNO Nodes",
-      "reference": "https://github.com/alexgenovese/ComfyUI-UNO-Flux",
-      "files": [
-        "https://github.com/alexgenovese/ComfyUI-UNO-Flux"
-      ],
-      "install_type": "git-clone",
-      "description": "ComfyUI UNO Nodes is a collection of nodes for ComfyUI that allows you to load and use UNO models."
-    },
-    {
       "author": "freelifehacker",
       "title": "ComfyUI-ImgMask2PNG",
       "reference": "https://github.com/freelifehacker/ComfyUI-ImgMask2PNG",
@@ -18996,6 +18912,16 @@
       ],
       "install_type": "git-clone",
       "description": "Custom nodes for managing [a/Ollama](https://ollama.com/) models in ComfyUI workflows. Load and unload models on-demand to optimize memory usage in constrained environments."
+    },
+    {
+      "author": "darth-veitcher",
+      "title": "comfyui_curu_auth",
+      "reference": "https://github.com/darth-veitcher/comfyui_curu_auth",
+      "files": [
+        "https://github.com/darth-veitcher/comfyui_curu_auth"
+      ],
+      "install_type": "git-clone",
+      "description": "Standalone ComfyUI custom node that gates a ComfyUI backend behind a bearer-token credential -- covers every route ComfyUI serves, including the /ws websocket handshake its own progress streaming depends on."
     },
     {
       "author": "ez-af",
@@ -20399,16 +20325,6 @@
       "description": "Scales the height of an image to the closest number divisible by 16, based on an input width and the aspect ratio of the image."
     },
     {
-      "author": "ImmortalPie",
-      "title": "PonySwitch Node",
-      "reference": "https://github.com/ImmortalPie/ComfyUI-PonySwitch",
-      "files": [
-        "https://github.com/ImmortalPie/ComfyUI-PonySwitch"
-      ],
-      "install_type": "git-clone",
-      "description": "The PonySwitch node is a custom node for ComfyUI that modifies prompts based on a toggle switch and adds configurable pony tags."
-    },
-    {
       "author": "LatentSpaceDirective",
       "title": "ComfyUI-Texturaizer",
       "id": "texturaizer",
@@ -21773,12 +21689,12 @@
     {
       "author": "Kling AI",
       "title": "ComfyUI-KLingAI-API",
-      "reference": "https://github.com/KwaiVGI/ComfyUI-KLingAI-API",
+      "reference": "https://github.com/KlingAIResearch/ComfyUI-KLingAI-API",
       "files": [
-        "https://github.com/KwaiVGI/ComfyUI-KLingAI-API"
+        "https://github.com/KlingAIResearch/ComfyUI-KLingAI-API"
       ],
       "install_type": "git-clone",
-      "description": "Provide high-quality video and image generation capabilities, meeting creators' needs for creative content production and management through more convenient operations, richer functionalities, professional parameters, and stunning effects."
+      "description": "Official Kling AI ComfyUI custom nodes for image and video generation through the Kling API. Requires a Kling API key; see the repository README for setup and pricing."
     },
     {
       "author": "lujiazho",
@@ -22025,6 +21941,16 @@
       ],
       "install_type": "git-clone",
       "description": "This extension extends ComfyUI's capabilities with respect to manipulating conditionings."
+    },
+    {
+      "author": "envy-ai",
+      "title": "Fast Node Refresh",
+      "reference": "https://github.com/envy-ai/fast_node_refresh",
+      "files": [
+        "https://github.com/envy-ai/fast_node_refresh"
+      ],
+      "install_type": "git-clone",
+      "description": "Automatically refresh file-backed node choices using native filesystem notifications and selective node-definition updates."
     },
     {
       "author": "kraglik",
@@ -24565,6 +24491,16 @@
       ],
       "install_type": "git-clone",
       "description": "Pick an LLM role (system prompt) from a dropdown and output it as a STRING for an LLM node's system_prompt. Modes: fixed, increment, or random over a start..end slice, with index/seed control_after_generate to step roles across a batch. Roles are plain Markdown files in roles/; add a .md file and restart to add a role. Node name: Set Role. Located under Add Node > LLM."
+    },
+    {
+      "author": "bradsec",
+      "title": "ComfyUI-Vitals",
+      "reference": "https://github.com/bradsec/ComfyUI_Vitals",
+      "files": [
+        "https://github.com/bradsec/ComfyUI_Vitals"
+      ],
+      "install_type": "git-clone",
+      "description": "A lightweight resource monitor for ComfyUI with CPU, RAM, NVIDIA GPU, VRAM and temperature readings."
     },
     {
       "author": "Dr.Positliver",
@@ -28140,16 +28076,6 @@
       "description": "ComfyUI Skipper Custom Nodes"
     },
     {
-      "author": "FewBox",
-      "title": "fewbox-outfit-comfyui",
-      "reference": "https://github.com/FewBox/fewbox-outfit-comfyui",
-      "files": [
-        "https://github.com/FewBox/fewbox-outfit-comfyui"
-      ],
-      "install_type": "git-clone",
-      "description": "Comfy Custom Node for Try-on."
-    },
-    {
       "author": "hua(Kungfu)",
       "title": "ComfyUI_to_webui",
       "reference": "https://github.com/kungful/ComfyUI_to_webui",
@@ -29613,6 +29539,16 @@
       "description": "Real-time monitoring and statistics for ComfyUI"
     },
     {
+      "author": "kiko9",
+      "title": "ComfyUI Harness",
+      "reference": "https://github.com/ComfyAssets/comfyui-harness",
+      "files": [
+        "https://github.com/ComfyAssets/comfyui-harness"
+      ],
+      "install_type": "git-clone",
+      "description": "A drop-down terminal in the ComfyUI page for your own agent CLI."
+    },
+    {
       "author": "TFL-TFL",
       "title": "ComfyUI_Text_Translation",
       "reference": "https://github.com/TFL-TFL/ComfyUI_Text_Translation",
@@ -29714,26 +29650,6 @@
       ],
       "install_type": "git-clone",
       "description": "This ComfyUI custom node processes SVG (Scalable Vector Graphics) images to ensure the artwork consistently fills its canvas, is visually centered, and optionally has a margin applied. It's designed to provide more accurate results for complex vector graphics, such as those generated by vector tracing tools, where simple geometric bounding boxes may not align with perceived visual extents."
-    },
-    {
-      "author": "papcorns",
-      "title": "ComfyUI Load Image From URL",
-      "reference": "https://github.com/papcorns/ComfyUI-Papcorns-Node-LoadImageFromUrl",
-      "files": [
-        "https://github.com/papcorns/ComfyUI-Papcorns-Node-LoadImageFromUrl"
-      ],
-      "install_type": "git-clone",
-      "description": "A ComfyUI custom node that allows you to load images directly from URLs or local file paths. This node provides a convenient way to import images into your ComfyUI workflows without manually downloading them first."
-    },
-    {
-      "author": "papcorns",
-      "title": "Papcorns ComfyUI Custom Nodes",
-      "reference": "https://github.com/papcorns/Papcorns-Comfyui-Custom-Nodes",
-      "files": [
-        "https://github.com/papcorns/Papcorns-Comfyui-Custom-Nodes"
-      ],
-      "install_type": "git-clone",
-      "description": "A collection of custom nodes for ComfyUI that enhances image processing and cloud storage capabilities."
     },
     {
       "author": "gabe-init",
@@ -31344,6 +31260,16 @@
       "description": "Switch sampler nodes for ComfyUI"
     },
     {
+      "author": "azazeal04",
+      "title": "comfyui-advanced-euler-sampler-extension",
+      "reference": "https://github.com/brahianrosswill/Comfyui_advanced_euler_sampler_extension",
+      "files": [
+        "https://github.com/brahianrosswill/Comfyui_advanced_euler_sampler_extension"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom node pack that registers advanced Euler and pyramid-noise samplers."
+    },
+    {
       "author": "flamacore",
       "title": "ComfyUI YouTube Uploader",
       "id": "comfyui-youtubeuploader",
@@ -31668,16 +31594,6 @@
     },
     {
       "author": "wasilone11",
-      "title": "ComfyUI Sync Lipsync Node",
-      "reference": "https://github.com/wasilone11/comfyui-sync-lipsync-node",
-      "files": [
-        "https://github.com/wasilone11/comfyui-sync-lipsync-node"
-      ],
-      "install_type": "git-clone",
-      "description": "This custom node allows you to perform audio-video lip synchronization inside ComfyUI using a simple interface."
-    },
-    {
-      "author": "wasilone11",
       "title": "ComfyUI Sync PVM Node",
       "reference": "https://github.com/wasilone11/comfyui-pvm-node",
       "files": [
@@ -31972,16 +31888,6 @@
       ],
       "install_type": "git-clone",
       "description": "ComfyUI nodes that allow the user to control the generation of diffusion models to increase and decrease level of detail. The model patch has no trainable parameters and can be applied to theoretically any diffusion model in existence. whether or not the implementation currently works for every diffusion model in existence is unknown."
-    },
-    {
-      "author": "facefusion",
-      "title": "FaceFusion ComfyUI",
-      "reference": "https://github.com/facefusion/facefusion-comfyui",
-      "files": [
-        "https://github.com/facefusion/facefusion-comfyui"
-      ],
-      "install_type": "git-clone",
-      "description": "Industry leading face manipulation platform"
     },
     {
       "author": "pmarmotte2",
@@ -32875,6 +32781,16 @@
       "description": "A custom node pack for ComfyUI that aligns and retargets skeletal pose data from driving videos to match reference images, enabling consistent motion transfer. (Description by CC)"
     },
     {
+      "author": "cedarconnor",
+      "title": "ComfyUI-SpheRoPE",
+      "reference": "https://github.com/cedarconnor/ComfyUI-SpheRoPE",
+      "files": [
+        "https://github.com/cedarconnor/ComfyUI-SpheRoPE"
+      ],
+      "install_type": "git-clone",
+      "description": "SpheRoPE LTX-2.3 ERP 360 video for ComfyUI (comfy-native)."
+    },
+    {
       "author": "vaishnav-vn",
       "title": "va1",
       "name": "va1",
@@ -33054,6 +32970,16 @@
       ],
       "install_type": "git-clone",
       "description": "comfyui-zeug (German for 'gear' or 'stuff') is a collection of custom nodes for ComfyUI, designed to enhance functionality and provide additional features."
+    },
+    {
+      "author": "adrianschubek",
+      "title": "ComfyUI Queue Persistence",
+      "reference": "https://github.com/adrianschubek/comfyui-queue-persistence",
+      "files": [
+        "https://github.com/adrianschubek/comfyui-queue-persistence"
+      ],
+      "install_type": "git-clone",
+      "description": "Save, restore, and switch between ComfyUI queues. Resume your work after switching workflows or restarting ComfyUI."
     },
     {
       "author": "g0kuvonlange",
@@ -35235,6 +35161,24 @@
       "description": "ThoughtBubble is a custom node for ComfyUI that provides an interactive canvas to build and manage your prompts in a more visual and organized way. Think of it as a whiteboard for your ideas, allowing you to link different concepts, create conditional logic, and dynamically generate prompts using a powerful set of commands."
     },
     {
+      "author": "matthewfriedrichs",
+      "title": "Asset Dock",
+      "id": "assetdock",
+      "reference": "https://github.com/matthewfriedrichs/ComfyUI-AssetDock",
+      "files": [
+        "https://github.com/matthewfriedrichs/ComfyUI-AssetDock"
+      ],
+      "install_type": "git-clone",
+      "tags": [
+        "gallery",
+        "assets",
+        "ui",
+        "media",
+        "lora"
+      ],
+      "description": "Bottom-docked gallery for ComfyUI-generated media and indexed model files (LoRAs, checkpoints, VAEs, ControlNets): wrapping grid with infinite scroll, fit toggle, zoom lightbox, client-side prompt search via PNG chunk parsing, favorites, batch actions, drag-out to loader nodes, workflow reuse in a new tab, metadata inspector, and per-model cover images. Pure frontend over the official assets API - no nodes, no server-side code of its own. Requires ComfyUI started with --enable-assets."
+    },
+    {
       "author": "Justify87",
       "title": "ComfyUI Multi-Analysis Heatmaps",
       "reference": "https://github.com/Justify87/ComfyUI-Multi-Analysis-Heatmaps",
@@ -36462,17 +36406,6 @@
     },
     {
       "author": "Verolelb",
-      "title": "Video Compressor (Unified)",
-      "id": "Video compressor",
-      "reference": "https://github.com/Verolelb/ComfyUI-VideoCompressor",
-      "files": [
-        "https://github.com/Verolelb/ComfyUI-VideoCompressor"
-      ],
-      "install_type": "git-clone",
-      "description": "Compress video in comfyui."
-    },
-    {
-      "author": "Verolelb",
       "title": "ComfyUI-Persistent-Queue",
       "reference": "https://github.com/co5dt/ComfyUI-Persistent-Queue",
       "files": [
@@ -37526,6 +37459,17 @@
       ],
       "install_type": "git-clone",
       "description": "Model-aware sigma schedules, sampler compatibility validation, and versioned inference profiles for ComfyUI."
+    },
+    {
+      "author": "rookiestar28",
+      "title": "ComfyUI-FilmHouse",
+      "id": "comfyui-filmhouse",
+      "reference": "https://github.com/rookiestar28/ComfyUI-FilmHouse",
+      "files": [
+        "https://github.com/rookiestar28/ComfyUI-FilmHouse"
+      ],
+      "install_type": "git-clone",
+      "description": "Pro-grade cinematic finishing for ComfyUI. 16 GPU-accelerated nodes for sharpening, color grading, tone mapping and film grain, each with a built-in live-preview editor and presets."
     },
     {
       "author": "MoonMoon82",
@@ -39114,6 +39058,16 @@
       "description": "Coherent sci-fi, fantasy, and horror scenes with independently lockable fields, cross-genre entities, and prose and JSON output. Offline, zero dependencies."
     },
     {
+      "author": "EnragedAntelope",
+      "title": "EA LLM",
+      "reference": "https://github.com/EnragedAntelope/comfyui-ea-llm",
+      "files": [
+        "https://github.com/EnragedAntelope/comfyui-ea-llm"
+      ],
+      "install_type": "git-clone",
+      "description": "Turn a short idea or an image into a full prompt with your own local LLM, then get the VRAM back before the sampler starts. Works with LM Studio, Ollama, llama.cpp, llama-swap, Strata, Basalt, Infernix and any OpenAI-compatible API."
+    },
+    {
       "author": "tester4488",
       "title": "mc_qwen",
       "reference": "https://github.com/tester4488/mc_qwen",
@@ -39923,16 +39877,6 @@
       "description": "ComfyUI custom node suite integrating multiple AI image generation APIs (Gemini, Flux.1 Kontext Pro) with unified authentication via ComfyUI API Key and real-time cost tracking. (Description by CC)"
     },
     {
-      "author": "StarIICraft",
-      "title": "ComfyUI-Simple-Selector",
-      "reference": "https://github.com/StarIICraft/ComfyUI-Simple-Selector",
-      "files": [
-        "https://github.com/StarIICraft/ComfyUI-Simple-Selector"
-      ],
-      "install_type": "git-clone",
-      "description": "Logic control node with 5 universal input ports that checks connections in reverse priority order and outputs the index of the first valid active input, with support for muted nodes and any data type."
-    },
-    {
       "author": "wwzhifeng",
       "title": "comfyui-jsonprompt",
       "reference": "https://github.com/wwzhifeng/comfyui-jsonprompt",
@@ -40286,14 +40230,24 @@
       "description": "MiniMax H3 for ComfyUI: one drag-and-drop input node covering t2va/fl2va/ref2va, plus step caching, partial decode and profiling."
     },
     {
-      "author": "huygiatrng",
-      "title": "Facefusion_comfyui",
-      "reference": "https://github.com/huygiatrng/Facefusion_comfyui",
+      "author": "nynxz",
+      "title": "ComfyUI PRXPixel",
+      "reference": "https://github.com/Nynxz/ComfyUI-PRXPixel",
       "files": [
-        "https://github.com/huygiatrng/Facefusion_comfyui"
+        "https://github.com/Nynxz/ComfyUI-PRXPixel"
       ],
       "install_type": "git-clone",
-      "description": "Advanced face swapping for ComfyUI with local ONNX inference - no API required!"
+      "description": "Photoroom PRXPixel (prxpixel-t2i) — pixel-space text-to-image (~7B DiT + Qwen3-VL) for ComfyUI."
+    },
+    {
+      "author": "nynxz",
+      "title": "Iris",
+      "reference": "https://github.com/Nynxz/ComfyUI-Iris",
+      "files": [
+        "https://github.com/Nynxz/ComfyUI-Iris"
+      ],
+      "install_type": "git-clone",
+      "description": "Native ComfyUI support for Iris-3B, a pixel-space text-to-image diffusion transformer. No extra requirements."
     },
     {
       "author": "obvirm",
@@ -40478,16 +40432,6 @@
       ],
       "install_type": "git-clone",
       "description": "Three custom ComfyUI nodes: Empty Image RGB, Text Line Break, and Random Chars (Append) for convenient utilities. (Description by CC)"
-    },
-    {
-      "author": "Zeknes",
-      "title": "Comfyui-LLM-Chat",
-      "reference": "https://github.com/Zeknes/Comfyui-LLM-Chat",
-      "files": [
-        "https://github.com/Zeknes/Comfyui-LLM-Chat"
-      ],
-      "install_type": "git-clone",
-      "description": "Custom ComfyUI node providing unified access to multiple Large Language Models including OpenAI-compatible APIs and local Ollama instances with image support."
     },
     {
       "author": "xiaoshengyvlin",
@@ -40719,6 +40663,17 @@
       ],
       "install_type": "git-clone",
       "description": "ComfyUI nodes for the official YuE2 Python pipeline: model loading, style/lyrics input, symbolic composition, semantic generation, acoustic synthesis, stereo decoding and score-conditioned covers. The engine is pinned to YuE2 v0.1.6"
+    },
+    {
+      "author": "jeankassio",
+      "title": "ComfyUI_MinimaxH3_Style_Selector",
+      "id": "ComfyUI_MinimaxH3_Style_Selector",
+      "reference": "https://github.com/jeankassio/ComfyUI_MinimaxH3_Style_Selector",
+      "files": [
+        "https://github.com/jeankassio/ComfyUI_MinimaxH3_Style_Selector"
+      ],
+      "install_type": "git-clone",
+      "description": "A visual style prompt selector for MiniMax H3 Image."
     },
     {
       "author": "ameyukisora",
@@ -40961,16 +40916,6 @@
       ],
       "install_type": "git-clone",
       "description": "A fast and flexible random prompt generator with 12 columns (Empty / Pre-filled SFW / Pre-filled NSFW). Pre filled with text so that you can get started right away. Supports comma or newline output and always adds quality tags."
-    },
-    {
-      "author": "Kebolder",
-      "title": "ComfyUI-Jax-Nodes",
-      "reference": "https://github.com/Kebolder/ComfyUI-Jax-Nodes",
-      "files": [
-        "https://github.com/Kebolder/ComfyUI-Jax-Nodes"
-      ],
-      "install_type": "git-clone",
-      "description": "Some custom nodes for weird niche needs when working with Krita"
     },
     {
       "author": "TuonoMindCode",
@@ -42751,16 +42696,6 @@
       "description": "A ComfyUI custom node pack that embeds a playable Tetris game inside a node UI, with image outputs for the live board and next-piece preview."
     },
     {
-      "author": "latentastronaut",
-      "title": "comfyui-latent-astronaut-suite",
-      "reference": "https://github.com/latentastronaut/comfyui-latent-astronaut-suite",
-      "files": [
-        "https://github.com/latentastronaut/comfyui-latent-astronaut-suite"
-      ],
-      "install_type": "git-clone",
-      "description": "ComfyUI nodes for batch processing, loops, and iteration workflows"
-    },
-    {
       "author": "d3cker",
       "title": "comfyui_remove_background",
       "reference": "https://github.com/d3cker/comfyui_remove_background",
@@ -43300,6 +43235,16 @@
       ],
       "install_type": "git-clone",
       "description": "A ComfyUI-native live resource monitor and snapshot node"
+    },
+    {
+      "author": "pbanddev",
+      "title": "ComfyUI Wildcard Helper",
+      "reference": "https://github.com/PBandDev/comfyui-wildcard-helper",
+      "files": [
+        "https://github.com/PBandDev/comfyui-wildcard-helper"
+      ],
+      "install_type": "git-clone",
+      "description": "Sidebar browser for Impact Pack wildcards in ComfyUI."
     },
     {
       "author": "DanrisiUA",
@@ -44136,16 +44081,6 @@
     },
     {
       "author": "SorenWeile",
-      "title": "INDG_CustomNodes",
-      "reference": "https://github.com/SorenWeile/INDG_CustomNodes",
-      "files": [
-        "https://github.com/SorenWeile/INDG_CustomNodes"
-      ],
-      "install_type": "git-clone",
-      "description": "Custom ComfyUI nodes for the INDG toolset including flexible image batching, path utilities, and memory cleanup."
-    },
-    {
-      "author": "SorenWeile",
       "title": "nbpOpenNode-ComfyUI",
       "reference": "https://github.com/SorenWeile/nbpOpenNode-ComfyUI",
       "files": [
@@ -44909,16 +44844,6 @@
       ],
       "install_type": "git-clone",
       "description": "A comprehensive suite of video quality assessment metrics for ComfyUI including fidelity metrics, temporal metrics, distributional metrics, and deep learning-based quality evaluation."
-    },
-    {
-      "author": "Candlehead",
-      "title": "Candlehead-Comfy-Nodez",
-      "reference": "https://github.com/Candlehead/Candlehead-Comfy-Nodez",
-      "files": [
-        "https://github.com/Candlehead/Candlehead-Comfy-Nodez"
-      ],
-      "install_type": "git-clone",
-      "description": "Comprehensive suite of utility nodes for ComfyUI including AspectToRes, ImageInfo, and TextProcessor for image processing workflows."
     },
     {
       "author": "Meisoftcoltd",
@@ -46220,17 +46145,6 @@
       "description": "Single ComfyUI node to securely download image/audio files from a URL."
     },
     {
-      "author": "rohit267",
-      "title": "Champdev Custom Nodes",
-      "id": "champdev",
-      "reference": "https://github.com/rohit267/champdev-comfyui-nodes",
-      "files": [
-        "https://github.com/rohit267/champdev-comfyui-nodes"
-      ],
-      "install_type": "git-clone",
-      "description": "Champdev Custom Nodes. Currently contains Champdev Save Image, auto delete image after input seconds, overwrite file, save to temp dir."
-    },
-    {
       "author": "ChunkyPanda29",
       "title": "ComfyUI-Pollinations-BYOP",
       "reference": "https://github.com/ChunkyPanda29/ComfyUI-Pollinations-BYOP",
@@ -46252,43 +46166,36 @@
     },
     {
       "author": "0xBeycan",
-      "title": "ComfyUI-ImageQualityGate",
-      "reference": "https://github.com/0xBeycan/ComfyUI-ImageQualityGate",
+      "title": "ComfyUI-BCNodes",
+      "id": "comfyui-bcnodes",
+      "reference": "https://github.com/0xBeycan/ComfyUI-BCNodes",
       "files": [
-        "https://github.com/0xBeycan/ComfyUI-ImageQualityGate"
+        "https://github.com/0xBeycan/ComfyUI-BCNodes"
       ],
       "install_type": "git-clone",
-      "description": "Single-node image quality gate for LoRA dataset filtering. Analyzes blur, sharpness, noise, clipping, and entropy with three-tier verdict (PASS/SO-SO/FAIL), center-weighted blur detection, and shot-type presets."
+      "description": "Utility nodes for ComfyUI, mostly for image work: prepare, generate, refine, check and save images, and keep workflows simple. Every node is built to be fast and light on RAM and VRAM."
     },
     {
       "author": "0xBeycan",
-      "title": "ComfyUI-SocialMediaExport",
-      "reference": "https://github.com/0xBeycan/ComfyUI-SocialMediaExport",
+      "title": "ComfyUI-BCVideoNodes",
+      "id": "comfyui-bcvideonodes",
+      "reference": "https://github.com/0xBeycan/ComfyUI-BCVideoNodes",
       "files": [
-        "https://github.com/0xBeycan/ComfyUI-SocialMediaExport"
+        "https://github.com/0xBeycan/ComfyUI-BCVideoNodes"
       ],
       "install_type": "git-clone",
-      "description": "A ComfyUI output node that takes a full-quality master image (any resolution, any aspect ratio) and emits platform-ready derivatives with the minimum possible cropping and a controlled, high-fidelity encode."
+      "description": "Video and audio nodes for ComfyUI: load, prepare, generate, check and save videos of any length, with their speech, voice and sound, from small nodes that work in any video pipeline. Every node is built to be fast and light on RAM and VRAM."
     },
     {
       "author": "0xBeycan",
-      "title": "ComfyUI-PostFx",
-      "reference": "https://github.com/0xBeycan/ComfyUI-PostFx",
+      "title": "ComfyUI-ConvRot-ControlNet",
+      "id": "comfyui-convrot-controlnet",
+      "reference": "https://github.com/0xBeycan/ComfyUI-ConvRot-ControlNet",
       "files": [
-        "https://github.com/0xBeycan/ComfyUI-PostFx"
+        "https://github.com/0xBeycan/ComfyUI-ConvRot-ControlNet"
       ],
       "install_type": "git-clone",
-      "description": "ComfyUI node for postfx library - Theme-based image post-processing & film-emulation pipeline — pure Python, CPU, no GPU."
-    },
-    {
-      "author": "0xBeycan",
-      "title": "ComfyUI-PreFlight",
-      "reference": "https://github.com/0xBeycan/ComfyUI-PreFlight",
-      "files": [
-        "https://github.com/0xBeycan/ComfyUI-PreFlight"
-      ],
-      "install_type": "git-clone",
-      "description": "Predict how Instagram, TikTok and X will treat your content before you post it. Local Qwen-VL observation + deterministic rules engine. No API keys, runs fully offline."
+      "description": "Load INT8 ConvRot (.comfy_quant) quantized ControlNet and model-patch files in stock ComfyUI loaders. No new nodes; patches ControlNetLoader, DiffControlNetLoader and ModelPatchLoader."
     },
     {
       "author": "nic-schi",
@@ -46843,16 +46750,6 @@
       ],
       "install_type": "git-clone",
       "description": "Auto-arrange workflow nodes with 4 layout algorithms, group-aware positioning, alignment tools, and undo"
-    },
-    {
-      "author": "evrardt",
-      "title": "ComfyUI-Spectrum",
-      "reference": "https://github.com/evrardt/ComfyUI-Spectrum",
-      "files": [
-        "https://github.com/evrardt/ComfyUI-Spectrum"
-      ],
-      "install_type": "git-clone",
-      "description": "Spectrum-style acceleration path for FLUX in ComfyUI."
     },
     {
       "author": "Damkohler",
@@ -47920,16 +47817,6 @@
     },
     {
       "author": "sorryhyun",
-      "title": "Flex Attention",
-      "reference": "https://github.com/sorryhyun/comfyui-flex-attention",
-      "files": [
-        "https://github.com/sorryhyun/comfyui-flex-attention"
-      ],
-      "install_type": "git-clone",
-      "description": "Flex Attention (torch.compile) node for ComfyUI. Uses PyTorch's built-in flex_attention with torch.compile — no extra dependencies, works on any GPU. Falls back to PyTorch SDPA when masks are present."
-    },
-    {
-      "author": "sorryhyun",
       "title": "SpectrumKSampler",
       "reference": "https://github.com/sorryhyun/ComfyUI-Spectrum-KSampler",
       "files": [
@@ -48007,6 +47894,16 @@
       ],
       "install_type": "git-clone",
       "description": "DAVE (DC Attenuation for diVersity Enhancement) as a drop-in MODEL patch for Anima / Cosmos-predict2 DiT: recover same-prompt sample diversity by attenuating the DC component of early-mid blocks over the first tau fraction of steps. Self-contained — bundles the shipped block-pool mask, pulls no training-repo code."
+    },
+    {
+      "author": "sorryhyun",
+      "title": "Anima Pixel Decoder",
+      "reference": "https://github.com/sorryhyun/ComfyUI-Anima-PixelDecoder",
+      "files": [
+        "https://github.com/sorryhyun/ComfyUI-Anima-PixelDecoder"
+      ],
+      "install_type": "git-clone",
+      "description": "Decode Anima renders straight from the DiT's last-layer features with a 25M-parameter pixel head, in place of VAE Decode: a MODEL tap (works with the stock KSampler and KSampler (Spectrum)) and a decode node that outputs IMAGE. A x2 head file decodes and upscales 2x in one readout. Weights: huggingface.co/sorryhyun/anima-pixel-decoder."
     },
     {
       "author": "spacewarpstudio",
@@ -49000,6 +48897,86 @@
       ],
       "install_type": "git-clone",
       "description": "Variables Board is a floating control center for ComfyUI workflows that centralizes parameters into a customizable overlay."
+    },
+    {
+      "author": "IA-gyz",
+      "title": "Magik Color Correct",
+      "reference": "https://github.com/IA-gyz/comfyui-magik-color-correct",
+      "files": [
+        "https://github.com/IA-gyz/comfyui-magik-color-correct"
+      ],
+      "install_type": "git-clone",
+      "description": "Magik Color Correct"
+    },
+    {
+      "author": "IA-gyz",
+      "title": "Magik Dropdown",
+      "reference": "https://github.com/IA-gyz/comfyui-magik-dropdown",
+      "files": [
+        "https://github.com/IA-gyz/comfyui-magik-dropdown"
+      ],
+      "install_type": "git-clone",
+      "description": "Magik Dropdown"
+    },
+    {
+      "author": "IA-gyz",
+      "title": "Magik Alert",
+      "reference": "https://github.com/IA-gyz/comfyui-magik-alert",
+      "files": [
+        "https://github.com/IA-gyz/comfyui-magik-alert"
+      ],
+      "install_type": "git-clone",
+      "description": "Magik Alert"
+    },
+    {
+      "author": "IA-gyz",
+      "title": "Magik Delay",
+      "reference": "https://github.com/IA-gyz/comfyui-magik-delay",
+      "files": [
+        "https://github.com/IA-gyz/comfyui-magik-delay"
+      ],
+      "install_type": "git-clone",
+      "description": "Magik Delay"
+    },
+    {
+      "author": "IA-gyz",
+      "title": "Magik Color Postpro",
+      "reference": "https://github.com/IA-gyz/comfyui-magik-color-postpro",
+      "files": [
+        "https://github.com/IA-gyz/comfyui-magik-color-postpro"
+      ],
+      "install_type": "git-clone",
+      "description": "Magik Color Postpro"
+    },
+    {
+      "author": "IA-gyz",
+      "title": "Magik Empty Latent",
+      "reference": "https://github.com/IA-gyz/comfyui-magik-empty-latent",
+      "files": [
+        "https://github.com/IA-gyz/comfyui-magik-empty-latent"
+      ],
+      "install_type": "git-clone",
+      "description": "Magik Empty Latent"
+    },
+    {
+      "author": "IA-gyz",
+      "title": "Magik Downpad",
+      "reference": "https://github.com/IA-gyz/comfyui-magik-downpad",
+      "files": [
+        "https://github.com/IA-gyz/comfyui-magik-downpad"
+      ],
+      "install_type": "git-clone",
+      "description": "Magik Downpad"
+    },
+    {
+      "author": "IA-gyz",
+      "title": "Magik Orthogonal Links",
+      "reference": "https://github.com/IA-gyz/comfyui-magik-orthogonal-links",
+      "files": [
+        "https://github.com/IA-gyz/comfyui-magik-orthogonal-links"
+      ],
+      "install_type": "git-clone",
+      "description": "Magik Orthogonal Links"
     },
     {
       "author": "hassan-mb",
@@ -50567,6 +50544,16 @@
       "description": "Intel XPU dynamic model unloader for ComfyUI, reimplements NVIDIA CUDA VRAM management for Arc B series GPUs. (Description by CC)"
     },
     {
+      "author": "allanmeng",
+      "title": "ComfyUI-ADLX-Monitor",
+      "reference": "https://github.com/zvonac99/ComfyUI-ADLX-Monitor",
+      "files": [
+        "https://github.com/zvonac99/ComfyUI-ADLX-Monitor"
+      ],
+      "install_type": "git-clone",
+      "description": "AMD-first ComfyUI monitor focused on ADLX telemetry on Windows, with compact GPU/CPU/RAM monitoring and workflow predictor support."
+    },
+    {
       "author": "Notimefornuts",
       "title": "comfyui-scalar-mask-blend",
       "reference": "https://github.com/Notimefornuts/comfyui-scalar-mask-blend",
@@ -50655,26 +50642,6 @@
       ],
       "install_type": "git-clone",
       "description": "A ComfyUI custom node that removes spikes from masks and converts them to smooth elliptical masks with feathered edges."
-    },
-    {
-      "author": "wwsmiao",
-      "title": "comfyui-wwdm-cystylediy",
-      "reference": "https://github.com/wwsmiao/comfyui-wwdm-cystylediy",
-      "files": [
-        "https://github.com/wwsmiao/comfyui-wwdm-cystylediy"
-      ],
-      "install_type": "git-clone",
-      "description": "Comprehensive ComfyUI theme plugin with cyberpunk aesthetics, dynamic visual effects, multilingual support, and extensive customization features for workflows. (Description by CC)"
-    },
-    {
-      "author": "wwsmiao",
-      "title": "comfyui-wwdm-aicd",
-      "reference": "https://github.com/wwsmiao/comfyui-wwdm-aicd",
-      "files": [
-        "https://github.com/wwsmiao/comfyui-wwdm-aicd"
-      ],
-      "install_type": "git-clone",
-      "description": "ComfyUI custom node collection providing text processing, regex extraction, JSON parsing, and AI chat capabilities with 22 nodes. (Description by CC)"
     },
     {
       "author": "sheldongriffin",
@@ -51377,16 +51344,6 @@
       ],
       "install_type": "git-clone",
       "description": "ComfyUI custom node to rotate OpenPose figures around their torso"
-    },
-    {
-      "author": "evanscho",
-      "title": "Advanced Mask Nodes",
-      "reference": "https://github.com/evanscho/ComfyUI-advanced-mask-nodes",
-      "files": [
-        "https://github.com/evanscho/ComfyUI-advanced-mask-nodes"
-      ],
-      "install_type": "git-clone",
-      "description": "A collection of custom nodes for ComfyUI"
     },
     {
       "author": "initialb-util",
@@ -52198,16 +52155,6 @@
       "description": "A ComfyUI node that automatically computes optimal width/height for supported models, aspect ratios, and generation modes with instant feedback."
     },
     {
-      "author": "catnipglitch",
-      "title": "comfyui-google-genmedia-custom-nodes",
-      "reference": "https://github.com/catnipglitch/comfyui-genmedia-gemini-api",
-      "files": [
-        "https://github.com/catnipglitch/comfyui-genmedia-gemini-api"
-      ],
-      "install_type": "git-clone",
-      "description": "ComfyUI custom nodes for Google GenMedia models (Veo, Imagen, Nano Banana, Gemini, Virtual-try-on, Lyria) with Gemini API key and Vertex AI dual auth support"
-    },
-    {
       "author": "CentralFloridaAttorney",
       "title": "ComfyUI-ZMongo",
       "reference": "https://github.com/CentralFloridaAttorney/ComfyUI-ZMongo",
@@ -52528,16 +52475,6 @@
       "description": "ComfyUI custom nodes for uploading and loading images from S3 buckets"
     },
     {
-      "author": "Herony82",
-      "title": "WanAnimatePreprocess Track",
-      "reference": "https://github.com/Herony82/ComfyUI-WanAnimatePreprocess-track",
-      "files": [
-        "https://github.com/Herony82/ComfyUI-WanAnimatePreprocess-track"
-      ],
-      "install_type": "git-clone",
-      "description": "TrackedPoseAndFaceDetection - PoseAndFaceDetection con selezione manuale dei punti di tracking e optical flow (Lucas-Kanade). Richiede ComfyUI-WanAnimatePreprocess."
-    },
-    {
       "author": "hiroki-abe-58",
       "title": "comfyui-acemusic",
       "reference": "https://github.com/hiroki-abe-58/ComfyUI-AceMusic",
@@ -52646,16 +52583,6 @@
       ],
       "install_type": "git-clone",
       "description": "ComfyUI custom nodes for RecGen 2D RGB-D to 3D reconstruction"
-    },
-    {
-      "author": "kallama",
-      "title": "comfyui_epub_tts",
-      "reference": "https://github.com/kallama/comfyui_epub_tts",
-      "files": [
-        "https://github.com/kallama/comfyui_epub_tts"
-      ],
-      "install_type": "git-clone",
-      "description": "Convert EPUB's into audiobooks using TTS nodes"
     },
     {
       "author": "Kentskooking",
@@ -53358,6 +53285,16 @@
       "description": "TEX (Tensor Expression Language). Per-pixel DSL for ComfyUI"
     },
     {
+      "author": "xavinitram",
+      "title": "Xavi",
+      "reference": "https://github.com/xavinitram/ComfyUI-XavisUtils",
+      "files": [
+        "https://github.com/xavinitram/ComfyUI-XavisUtils"
+      ],
+      "install_type": "git-clone",
+      "description": "Houdini/Nuke-style UX tools for ComfyUI — node inspector, shake disconnect, wire knife, input rewire, drop on wire, tab search, dot on wire, dataflow highlight, RMB zoom"
+    },
+    {
       "author": "xergon",
       "title": "Save Video HQ",
       "reference": "https://github.com/xergon/ComfyUI-SaveVideoHQ",
@@ -53606,7 +53543,7 @@
         "https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks"
       ],
       "install_type": "git-clone",
-      "description": "Remove visible and invisible AI watermarks (Gemini / Nano Banana, ChatGPT, Stable Diffusion) and erase regions, inside ComfyUI."
+      "description": "Remove visible and invisible AI watermarks (Gemini / Nano Banana, ChatGPT, Stable Diffusion), erase regions, and run a 61 MB CPU-only AI image detector and 10-provider generator classifier inside ComfyUI."
     },
     {
       "author": "shommey",
@@ -53627,6 +53564,16 @@
       ],
       "install_type": "git-clone",
       "description": "Aspect-ratio calculator node for ComfyUI — preset + custom ratios, base-resolution scaling, dimensions snapped to multiples of 8, with a live web preview."
+    },
+    {
+      "author": "Dragon7108",
+      "title": "ComfyUI-MOSSImagePrompt",
+      "reference": "https://github.com/Dragon7108/ComfyUI-MOSSImagePrompt",
+      "files": [
+        "https://github.com/Dragon7108/ComfyUI-MOSSImagePrompt"
+      ],
+      "install_type": "git-clone",
+      "description": "MOSS-Image prompt with up to 4 reference images read by the text encoder, each with its own strength slider, plus one for the prompt's words. No VAE or LoRA needed."
     },
     {
       "author": "baslack",
@@ -53898,6 +53845,17 @@
       ],
       "install_type": "git-clone",
       "description": "Connect cloud image and video generation APIs to composable ComfyUI workflows."
+    },
+    {
+      "author": "vantang",
+      "title": "mflux Runner for Apple Silicon",
+      "id": "mflux-runner",
+      "reference": "https://github.com/vantang/ComfyUI-mflux-Runner",
+      "files": [
+        "https://github.com/vantang/ComfyUI-mflux-Runner"
+      ],
+      "install_type": "git-clone",
+      "description": "Run local FLUX.2 Klein 4B Q8 on Apple Silicon with dynamic LoRA, image editing and per-image memory release. Requires mflux and MLX."
     },
     {
       "author": "elowbe",
@@ -54264,26 +54222,6 @@
       "description": "Wire Loom nodes for organizing and bundling wires in ComfyUI workflows into reusable streams. (Description by CC)"
     },
     {
-      "author": "veoreg",
-      "title": "ComfyUI-ForcedAlignTimings",
-      "reference": "https://github.com/veoreg/ComfyUI-ForcedAlignTimings",
-      "files": [
-        "https://github.com/veoreg/ComfyUI-ForcedAlignTimings"
-      ],
-      "install_type": "git-clone",
-      "description": "Word-level forced alignment for the Synthy/iRead custom TTS provider that aligns generated speech against known input text and returns per-word timings."
-    },
-    {
-      "author": "veoreg",
-      "title": "ComfyUI-SmartGridCutter",
-      "reference": "https://github.com/veoreg/ComfyUI-SmartGridCutter",
-      "files": [
-        "https://github.com/veoreg/ComfyUI-SmartGridCutter"
-      ],
-      "install_type": "git-clone",
-      "description": "Universal grid image splitter for ComfyUI that automatically detects grid layout by analyzing brightness/contrast and splits any grid image into individual frames."
-    },
-    {
       "author": "julienpmorand",
       "title": "comfyui_custom_pipe",
       "reference": "https://github.com/julienpmorand/comfyui_custom_pipe",
@@ -54584,7 +54522,7 @@
         "https://github.com/Moon-NE/MoonNe_Nodes"
       ],
       "install_type": "git-clone",
-      "description": "Text utilities and NTD11 video mosaic nodes. Includes weighted random prompts, text concatenation, a video file picker, folder batch processing, and audio preservation. Video detection requires an NVIDIA CUDA GPU."
+      "description": "Text utilities and NTD11 mosaic nodes for single videos, video folders, and still-image folders. Videos preserve audio and support optional SAM2 contour tracking. Images are saved as PNG with transparency. Detection requires an NVIDIA CUDA GPU."
     },
     {
       "author": "younestft",
@@ -54859,16 +54797,6 @@
       ],
       "install_type": "git-clone",
       "description": "A small utility custom nodes."
-    },
-    {
-      "author": "rikunarita",
-      "title": "ComfyUI-ModelMergeCosmosPredict-2B-Slerp",
-      "reference": "https://github.com/rikunarita/ComfyUI-ModelMergeCosmosPredict-2B-Slerp",
-      "files": [
-        "https://github.com/rikunarita/ComfyUI-ModelMergeCosmosPredict-2B-Slerp"
-      ],
-      "install_type": "git-clone",
-      "description": "Slerp model merging node specifically for Cosmos Predict 2B. Supports layer-wise ratio adjustment."
     },
     {
       "author": "Tsubasa109",
@@ -55413,16 +55341,6 @@
       "description": "ComfyUI node package for BYOK (bring-your-own-key) access to external generative APIs: Gemini, Veo, and more via LiteLLM."
     },
     {
-      "author": "Ave-Mollan",
-      "title": "civitai-sdk-api-nodes-for-comfyui",
-      "reference": "https://github.com/Ave-Mollan/CivitAI-SDK-API-nodes-for-ComfyUI",
-      "files": [
-        "https://github.com/Ave-Mollan/CivitAI-SDK-API-nodes-for-ComfyUI"
-      ],
-      "install_type": "git-clone",
-      "description": "ComfyUI custom nodes for CivitAI cloud image generation via API"
-    },
-    {
       "author": "stratopause-lsc",
       "title": "ComfyUI-MacMemoryMonitor",
       "reference": "https://github.com/stratopause-lsc/ComfyUI-MacMemoryMonitor",
@@ -55451,6 +55369,76 @@
       ],
       "install_type": "git-clone",
       "description": "Touch-first card-grid picker with preview thumbnails for the folder-backed model combos (LoRA, checkpoint, VAE, ControlNet, UNet, CLIP, upscale)."
+    },
+    {
+      "author": "laurigates",
+      "title": "Touch Resize",
+      "reference": "https://github.com/laurigates/comfyui-touch-resize",
+      "files": [
+        "https://github.com/laurigates/comfyui-touch-resize"
+      ],
+      "install_type": "git-clone",
+      "description": "Big corner grab-handles for resizing ComfyUI nodes and groups on touch devices."
+    },
+    {
+      "author": "laurigates",
+      "title": "Touch Numeric",
+      "reference": "https://github.com/laurigates/comfyui-touch-numeric",
+      "files": [
+        "https://github.com/laurigates/comfyui-touch-numeric"
+      ],
+      "install_type": "git-clone",
+      "description": "Touch-friendly keypad, steppers, and slider modal for seed and INT/FLOAT widgets — seed history, keypad lock, and control_after_generate folded in."
+    },
+    {
+      "author": "laurigates",
+      "title": "Prompt Editor",
+      "reference": "https://github.com/laurigates/comfyui-prompt-editor",
+      "files": [
+        "https://github.com/laurigates/comfyui-prompt-editor"
+      ],
+      "install_type": "git-clone",
+      "description": "Full-screen touch editor for multiline prompt widgets: weight steppers, embedding/LoRA insert palette, and a token counter."
+    },
+    {
+      "author": "laurigates",
+      "title": "Touch Tooltips",
+      "reference": "https://github.com/laurigates/comfyui-touch-tooltips",
+      "files": [
+        "https://github.com/laurigates/comfyui-touch-tooltips"
+      ],
+      "install_type": "git-clone",
+      "description": "Long-press tooltips for ComfyUI widgets and sockets on touch devices."
+    },
+    {
+      "author": "laurigates",
+      "title": "Touch Connect",
+      "reference": "https://github.com/laurigates/comfyui-touch-connect",
+      "files": [
+        "https://github.com/laurigates/comfyui-touch-connect"
+      ],
+      "install_type": "git-clone",
+      "description": "Magnifier loupe under your finger for accurate node-connection dragging on touch devices."
+    },
+    {
+      "author": "laurigates",
+      "title": "Output Swap",
+      "reference": "https://github.com/laurigates/comfyui-output-swap",
+      "files": [
+        "https://github.com/laurigates/comfyui-output-swap"
+      ],
+      "install_type": "git-clone",
+      "description": "Drag one output onto another to take over its downstream links — reroute a connection's source without hunting for the target input."
+    },
+    {
+      "author": "laurigates",
+      "title": "Sampler Info",
+      "reference": "https://github.com/laurigates/comfyui-sampler-info",
+      "files": [
+        "https://github.com/laurigates/comfyui-sampler-info"
+      ],
+      "install_type": "git-clone",
+      "description": "Rich metadata + fuzzy-search picker dialog for ComfyUI's sampler_name / sampler / scheduler combo widgets. Tooltip with year / family / ODE order / good-for, plus a centered modal that replaces the cryptic native dropdown."
     },
     {
       "author": "dingmuliang",
@@ -56633,16 +56621,6 @@
       "description": "Custom math, string, and utility nodes for ComfyUI workflows including LoRA preview and group input management. (Description by CC)"
     },
     {
-      "author": "Marigold1122",
-      "title": "Chat-Image-Bridge-Node",
-      "reference": "https://github.com/Marigold1122/Chat-Image-Bridge-Node",
-      "files": [
-        "https://github.com/Marigold1122/Chat-Image-Bridge-Node"
-      ],
-      "install_type": "git-clone",
-      "description": "Third-party API image generation node collection for ComfyUI supporting OpenAI-compatible chat interfaces and GPT Image with custom API endpoints and model configuration. (Description by CC)"
-    },
-    {
       "author": "Mario5Gray",
       "title": "rknn-lcm-client-comfyui",
       "reference": "https://github.com/Mario5Gray/rknn-lcm-client-comfyui",
@@ -57284,13 +57262,13 @@
     },
     {
       "author": "alphaziod",
-      "title": "saya-comfy-couple-plus",
-      "reference": "https://github.com/alphaziod/saya-comfy-couple-plus",
+      "title": "Saya Couple",
+      "reference": "https://github.com/alphaziod/saya-studio-x-couple",
       "files": [
-        "https://github.com/alphaziod/saya-comfy-couple-plus"
+        "https://github.com/alphaziod/saya-studio-x-couple"
       ],
       "install_type": "git-clone",
-      "description": "Saya Comfy Couple+ is a modified Comfy Couple node for ComfyUI made for cleaner solo, duo, and dual-character workflows with better control over prompts, masks, and IPAdapter routing."
+      "description": "Separate MAIN scene / ACTION / P1 / P2 prompts for each character, in couple or solo mode, with no changes to the ComfyUI core."
     },
     {
       "author": "andreyvagner74-art",
@@ -57521,16 +57499,6 @@
       ],
       "install_type": "git-clone",
       "description": "A ComfyUI custom node that automatically starts a local HTTPS proxy server, enabling web applications deployed on public HTTPS pages to securely connect to your local ComfyUI instance."
-    },
-    {
-      "author": "caodidi804-bit",
-      "title": "ComfyUI-Seedance2-AllRef",
-      "reference": "https://github.com/caodidi804-bit/ComfyUI-Seedance2-AllRef",
-      "files": [
-        "https://github.com/caodidi804-bit/ComfyUI-Seedance2-AllRef"
-      ],
-      "install_type": "git-clone",
-      "description": "Custom node for generating videos using ByteDance Seedance 2.0 API with support for person and background reference images."
     },
     {
       "author": "chikiu-san",
@@ -58191,6 +58159,16 @@
       ],
       "install_type": "git-clone",
       "description": "A ComfyUI custom node suite for Audio-to-Audio Schrödinger Bridges (A2SB) with state-of-the-art audio restoration, bandwidth extension, and inpainting optimized for modern NVIDIA GPUs."
+    },
+    {
+      "author": "mmoalem",
+      "title": "ComfyuAudioNodes-BitsAndBobs",
+      "reference": "https://github.com/mmoalem/ComfyuAudioNodes-BitsAndBobs",
+      "files": [
+        "https://github.com/mmoalem/ComfyuAudioNodes-BitsAndBobs"
+      ],
+      "install_type": "git-clone",
+      "description": "Nodes for ACE-Step 1.5 and XL: GGUF loaders, a multi LoRA/DoRA/LoKr loader with per-layer scaling, an experimental chord injector and a multi-audio comparison utility. Work in progress."
     },
     {
       "author": "mortyhuang",
@@ -59014,16 +58992,6 @@
       "description": "Canvas Preset Studio provides an easy way to select, preview, and validate image and video canvas sizes for AI workflows."
     },
     {
-      "author": "JousiaPiha",
-      "title": "comfyui-multiprompt-batch",
-      "reference": "https://github.com/JousiaPiha/comfyui-multiprompt-batch",
-      "files": [
-        "https://github.com/JousiaPiha/comfyui-multiprompt-batch"
-      ],
-      "install_type": "git-clone",
-      "description": "ComfyUI custom nodes for true multi-prompt batch conditioning."
-    },
-    {
       "author": "timothy692",
       "title": "Comfyui-SynthidBypass",
       "reference": "https://github.com/timothy692/Comfyui-SynthidBypass",
@@ -59042,16 +59010,6 @@
       ],
       "install_type": "git-clone",
       "description": "Crop and Paste custom nodes for ComfyUI — crop images to mask bboxes and paste them back with alpha blending"
-    },
-    {
-      "author": "matchbull6",
-      "title": "ComfyUI-Nodebox",
-      "reference": "https://github.com/matchbull6/ComfyUI-Nodebox",
-      "files": [
-        "https://github.com/matchbull6/ComfyUI-Nodebox"
-      ],
-      "install_type": "git-clone",
-      "description": "A growing collection of custom ComfyUI nodes built while learning AI image generation — practical tools and helpers picked up along the way."
     },
     {
       "author": "muskccat",
@@ -59082,16 +59040,6 @@
       ],
       "install_type": "git-clone",
       "description": "Self-contained ComfyUI remove core extension with region editing and mask processing for image inpainting. (Description by CC)"
-    },
-    {
-      "author": "isam2024",
-      "title": "ComfyUI-FluxHallucinate",
-      "reference": "https://github.com/isam2024/ComfyUI-FluxHallucinate",
-      "files": [
-        "https://github.com/isam2024/ComfyUI-FluxHallucinate"
-      ],
-      "install_type": "git-clone",
-      "description": "Intentionally degrade Flux dev.1's prompt adherence to recreate the loose, random, *hallucinatory* feel of SD1.5 / SDXL."
     },
     {
       "author": "Tulut114",
@@ -59132,16 +59080,6 @@
       ],
       "install_type": "git-clone",
       "description": "krea.ai-style moodboard and vibe transfer for identity-preserving editing using Krea 2 model, as ComfyUI nodes for style and composition control."
-    },
-    {
-      "author": "Mister-Link",
-      "title": "ComfyUI-Qwen-TeleStyle",
-      "reference": "https://github.com/Mister-Link/ComfyUI-Qwen-TeleStyle",
-      "files": [
-        "https://github.com/Mister-Link/ComfyUI-Qwen-TeleStyle"
-      ],
-      "install_type": "git-clone",
-      "description": "Reproduces Qwen TeleStyle's style-transfer pipeline as native ComfyUI nodes with weights read directly from ComfyUI's model folders."
     },
     {
       "author": "TomiLikesToCode",
@@ -60464,6 +60402,16 @@
       "description": "Timed and untimed Qwen-only image and video references for ComfyUI's core MiniMax H3 Ref2VA node."
     },
     {
+      "author": "ethanfel",
+      "title": "ComfyUI-vclone-patch",
+      "reference": "https://github.com/ethanfel/ComfyUI-vclone-patch",
+      "files": [
+        "https://github.com/ethanfel/ComfyUI-vclone-patch"
+      ],
+      "install_type": "git-clone",
+      "description": "A temporary runtime patch for ComfyUI that removes an in-memory clone statement from MiniMax H3 attention, working around a confirmed performance regression, with no workflow node added. (Description by CC)"
+    },
+    {
       "author": "pixelpainter",
       "title": "Enhanced Prompt Editor",
       "id": "comfyui-ai-prompt-editor",
@@ -60579,6 +60527,17 @@
       "description": "Nodes: Live Chat Stream. Chat with an LLM / VLM (Ollama) inside a node and turn the streaming reply into images - generation starts as soon as the prompt is written, while the rest of the reply is still streaming. Two prompt lanes (clean <prompt> block and the model's own thinking / reply / inner monologue), character presets, image input/output for I2I, optional decision-model image judge, VRAM auto-unload, and multi-language UI (en/ja/zh)."
     },
     {
+      "author": "ketle-man",
+      "title": "VRM Pose Studio",
+      "id": "comfyui-vrm-pose-studio",
+      "reference": "https://github.com/ketle-man/ComfyUI-VRM-Pose-Studio",
+      "files": [
+        "https://github.com/ketle-man/ComfyUI-VRM-Pose-Studio"
+      ],
+      "install_type": "git-clone",
+      "description": "Full-browser 3D scene / pose / video studio for VRM models running on ComfyUI (/vps). Multiple VRM models, props, lights, cameras and cuts on a keyframe timeline, image/video to pose with the native SAM 3D Body nodes, regional prompts (BV Node Pack), and a Generate tab that sends renders to your workflows via the Load Studio Render node. three.js / three-vrm are bundled locally (no CDN)."
+    },
+    {
       "author": "xeinherjer-dev",
       "title": "XENodes",
       "reference": "https://github.com/xeinherjer-dev/ComfyUI-XENodes",
@@ -60598,72 +60557,6 @@
       ],
       "install_type": "git-clone",
       "description": "Copy the shot, not the actors: reference video → depth map, OpenPose skeleton (DWPose, tracked and smoothed) or canny line video for Seedance 2.0/2.5 reference video, MiniMax H3 Fun ControlNet (depth / pose / canny) and Wan VACE. Six nodes: Depth / Pose / Canny as IMAGE→IMAGE and VIDEO→VIDEO with the model presets (fps, frame-size multiples) applied. Apache-2.0."
-    },
-    {
-      "author": "hanshs474",
-      "title": "ComfyUI-Kavel",
-      "id": "comfyui-kavel",
-      "reference": "https://github.com/hanshs474/ComfyUI-Kavel",
-      "files": [
-        "https://github.com/hanshs474/ComfyUI-Kavel"
-      ],
-      "install_type": "git-clone",
-      "description": "Generate and edit images through the kavel.ai API. Works without an API key on the free tier; add a key to use your account's models (Nano Banana 2, GPT Image 2, Seedream)."
-    },
-    {
-      "author": "hanshs474",
-      "title": "ComfyUI-SayMaker",
-      "id": "comfyui-saymaker",
-      "reference": "https://github.com/hanshs474/ComfyUI-SayMaker",
-      "files": [
-        "https://github.com/hanshs474/ComfyUI-SayMaker"
-      ],
-      "install_type": "git-clone",
-      "description": "Generate and edit images and animate them into video through the SayMaker API (Veo 3.1, Kling 3.0, Seedance 2.0, Nano Banana 2, GPT Image 2.5). No local GPU; needs a SayMaker API key."
-    },
-    {
-      "author": "hanshs474",
-      "title": "ComfyUI-emaki",
-      "id": "comfyui-emaki",
-      "reference": "https://github.com/hanshs474/ComfyUI-emaki",
-      "files": [
-        "https://github.com/hanshs474/ComfyUI-emaki"
-      ],
-      "install_type": "git-clone",
-      "description": "Seedance 2.5 text to video and image to video through the emaki API (Seedance 2.0, MiniMax H3, Veo 3.1 and Nano Banana 2 for first frames too). No local GPU; needs an emaki API key."
-    },
-    {
-      "author": "hanshs474",
-      "title": "ComfyUI-Veida",
-      "id": "comfyui-veida",
-      "reference": "https://github.com/hanshs474/ComfyUI-Veida",
-      "files": [
-        "https://github.com/hanshs474/ComfyUI-Veida"
-      ],
-      "install_type": "git-clone",
-      "description": "Generate and edit images through the Veida AI API. Works without an API key on the free tier; add a key to use your account's models (GPT Image 2.5, GPT Image 2, Nano Banana 2, Seedream 5.0)."
-    },
-    {
-      "author": "hanshs474",
-      "title": "ComfyUI-FreeImageToVideo",
-      "id": "comfyui-freeimagetovideo",
-      "reference": "https://github.com/hanshs474/ComfyUI-FreeImageToVideo",
-      "files": [
-        "https://github.com/hanshs474/ComfyUI-FreeImageToVideo"
-      ],
-      "install_type": "git-clone",
-      "description": "Text to video and image to video with sound (MiniMax H3) through the Free Image to Video API: connect any IMAGE as the first frame or leave it empty for text to video; the MP4 is saved to the output folder. No local GPU; needs a Free Image to Video API key."
-    },
-    {
-      "author": "hanshs474",
-      "title": "ComfyUI-aigifmaker",
-      "id": "comfyui-aigifmaker",
-      "reference": "https://github.com/hanshs474/ComfyUI-aigifmaker",
-      "files": [
-        "https://github.com/hanshs474/ComfyUI-aigifmaker"
-      ],
-      "install_type": "git-clone",
-      "description": "Text to animated GIF through the AI GIF Maker API (native GIF generation, not a converted video). Outputs every frame as an IMAGE batch plus the saved .gif. No local GPU; needs an AI GIF Maker API key."
     },
     {
       "author": "lostmywind",
@@ -60860,6 +60753,56 @@
       ],
       "install_type": "git-clone",
       "description": "Adapts Qwen Multiangle Camera prompts and camera coordinates for multi-angle MiniMax H3 image editing."
+    },
+    {
+      "author": "ukr8b3g-cmyk",
+      "title": "H3 Continuum EZ Studio",
+      "reference": "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum-EZ",
+      "files": [
+        "https://github.com/ukr8b3g-cmyk/ComfyUI-H3-Continuum-EZ"
+      ],
+      "install_type": "git-clone",
+      "description": "Visual timeline for MiniMax H3 video generation with shot editing, reference images, audio, and project saving. Powered by the H3 Continuum generation engine."
+    },
+    {
+      "author": "ukr8b3g-cmyk",
+      "title": "PLaMo Prompt Translator",
+      "reference": "https://github.com/ukr8b3g-cmyk/ComfyUI-PLaMo-Prompt-Translator",
+      "files": [
+        "https://github.com/ukr8b3g-cmyk/ComfyUI-PLaMo-Prompt-Translator"
+      ],
+      "install_type": "git-clone",
+      "description": "Translate image prompts and plain text locally through LM Studio with PLaMo 3 Translate. Supports 53 language choices, side-by-side editors, and automatic splitting for long text."
+    },
+    {
+      "author": "ukr8b3g-cmyk",
+      "title": "Anima Character Sheet Designer",
+      "reference": "https://github.com/ukr8b3g-cmyk/Anima-Character-Sheet-Designer",
+      "files": [
+        "https://github.com/ukr8b3g-cmyk/Anima-Character-Sheet-Designer"
+      ],
+      "install_type": "git-clone",
+      "description": "Create character sheets in ComfyUI with Anima, using prompt text or local image tags. Generate up to 13 independent views with editable prompts and assemble them into a sheet."
+    },
+    {
+      "author": "ukr8b3g-cmyk",
+      "title": "ACE Music Flash Dial",
+      "reference": "https://github.com/ukr8b3g-cmyk/ComfyUI-ACE-Music-Flash-Dial",
+      "files": [
+        "https://github.com/ukr8b3g-cmyk/ComfyUI-ACE-Music-Flash-Dial"
+      ],
+      "install_type": "git-clone",
+      "description": "Create songs and instrumentals with ACE Music V1 Flash in ComfyUI. Includes bilingual style presets, a lyrics editor, a section timeline, take comparison and audio finishing."
+    },
+    {
+      "author": "ukr8b3g-cmyk",
+      "title": "Ideogram 4.6 Character Sheet Designer",
+      "reference": "https://github.com/ukr8b3g-cmyk/ComfyUI-Ideogram-46-Character-Sheet-Designer",
+      "files": [
+        "https://github.com/ukr8b3g-cmyk/ComfyUI-Ideogram-46-Character-Sheet-Designer"
+      ],
+      "install_type": "git-clone",
+      "description": "Create multi-view character sheets from a reference image with Ideogram 4.6. Includes a live layout preview, automatic generation modes and per-side character features."
     },
     {
       "author": "D33MO",
@@ -61196,6 +61139,16 @@
       ]
     },
     {
+      "author": "kaerozhi",
+      "title": "ComfyUI Waxa Tools",
+      "reference": "https://github.com/kaerozhi/comfyui-waxa-tools",
+      "files": [
+        "https://github.com/kaerozhi/comfyui-waxa-tools"
+      ],
+      "install_type": "git-clone",
+      "description": "An action-bar resource monitor for ComfyUI with CPU, RAM, NVIDIA GPU, VRAM, temperature and power readings, plus on-demand cache clearing."
+    },
+    {
       "author": "hvostovsky",
       "title": "DDRK Omega Sampler",
       "reference": "https://github.com/HVOSTOVSKY/DDRK-Omega-Sampler",
@@ -61493,6 +61446,50 @@
       "description": "Fast and regularized Flow Matching and Diffusion samplers (Flow-WLS Savitzky-Golay multistep, CAB-2..6, and high-order DPM++ solvers) achieving stable few-step generation in 10 steps with zero artifacts."
     },
     {
+      "author": "Iakov Savelev",
+      "title": "Adaptive-step samplers (SA-Solver stochastic strength, predictor-corrector error estimate)",
+      "id": "adaptive-step-samplers",
+      "reference": "https://github.com/YakovSava/adaptive-step-samplers",
+      "files": [
+        "https://github.com/YakovSava/adaptive-step-samplers"
+      ],
+      "install_type": "git-clone",
+      "description": "Nodes: Adaptive SA Sampler (exposes the stochastic strength and noise window that ComfyUI hardcodes in sa_solver), Adaptive PC Sampler (Adams predictor-corrector with a free local error estimate) and Trajectory Probe (per-step diagnostics). Research code with measurements."
+    },
+    {
+      "author": "Iakov Savelev",
+      "title": "Flow-SDE Sampler (curvature- and error-adaptive stochasticity)",
+      "id": "flow-sde-research",
+      "reference": "https://github.com/YakovSava/flow-sde-research",
+      "files": [
+        "https://github.com/YakovSava/flow-sde-research"
+      ],
+      "install_type": "git-clone",
+      "description": "Flow-SDE Sampler node: controls how much noise an SDE sampler injects at each step for flow-matching models at low step counts. Research code; measured on Anima, Flux and MOSS-Image, with mostly negative results documented in the README."
+    },
+    {
+      "author": "Iakov Savelev",
+      "title": "Flow-WLS Sampler (regularized multistep, quantization study)",
+      "id": "flow-wls-research",
+      "reference": "https://github.com/YakovSava/flow-wls-research",
+      "files": [
+        "https://github.com/YakovSava/flow-wls-research"
+      ],
+      "install_type": "git-clone",
+      "description": "Nodes: Flow-WLS Sampler and Flow Easy Sampler, regularized multistep integration for flow-matching models, plus the research code of a study of how such samplers behave under FP8/INT4 quantization errors."
+    },
+    {
+      "author": "Iakov Savelev",
+      "title": "Momentum samplers for flow models (EMA momentum, damped extrapolation, any-sampler filter)",
+      "id": "momentum-cfg-samplers-research",
+      "reference": "https://github.com/YakovSava/momentum-cfg-samplers-research",
+      "files": [
+        "https://github.com/YakovSava/momentum-cfg-samplers-research"
+      ],
+      "install_type": "git-clone",
+      "description": "Momentum on the data prediction for DPM-Solver++-style samplers on flow-matching models: a negative coefficient lowers the error at equal step count, a positive one only adds lag. Nodes: Sampler Momentum, Sampler Momentum Filter (wraps any one-evaluation sampler, unevaluated), Sigmas grid; KSampler entries ddim_momentum, dpmpp_2m_sde_damped and <base>_momentumized. Includes a diagnosis of why the 2023 dpmpp_dualsde_momentumized fails on flow models."
+    },
+    {
       "author": "zaum",
       "title": "ComfyUI Sidebar Hider",
       "reference": "https://github.com/zaum/comfyui-sidebar-hider",
@@ -61541,6 +61538,96 @@
       ],
       "install_type": "git-clone",
       "description": "BSAI H3 upscale 4K - dedicated AI video super-resolution / 4K upscaling plugin for ComfyUI (MiniMax H3, Real-ESRGAN, Tile, FP16)"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI_ComfyUI_IndexTTS-2.5",
+      "reference": "https://github.com/xm6018924/BSAI_ComfyUI_IndexTTS-2.5",
+      "files": [
+        "https://github.com/xm6018924/BSAI_ComfyUI_IndexTTS-2.5"
+      ],
+      "install_type": "git-clone",
+      "description": "BSAI ComfyUI IndexTTS-2.5 - Text-to-Speech plugin with auto model download (ModelScope/HuggingFace)"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI-MiniMAX-H3-Prompt",
+      "reference": "https://github.com/xm6018924/BSAI-MiniMAX-H3-Prompt",
+      "files": [
+        "https://github.com/xm6018924/BSAI-MiniMAX-H3-Prompt"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom node for optimizing MiniMax H3 video generation prompts based on the H3 model manual"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI-ComfyUI_Contextual-Series",
+      "reference": "https://github.com/xm6018924/BSAI-ComfyUI_Contextual-Series",
+      "files": [
+        "https://github.com/xm6018924/BSAI-ComfyUI_Contextual-Series"
+      ],
+      "install_type": "git-clone",
+      "description": "Extract reference frames from previously generated video to maintain visual consistency across sequential MiniMax H3 video generations"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI-ComfyUI-H3-Film-Factory",
+      "reference": "https://github.com/xm6018924/BSAI-ComfyUI-H3-Film-Factory",
+      "files": [
+        "https://github.com/xm6018924/BSAI-ComfyUI-H3-Film-Factory"
+      ],
+      "install_type": "git-clone",
+      "description": "Complete film production toolkit for MiniMax H3: asset library, storyboard clip management, subtitle rendering, media combining, and contextual frame extraction"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI_Premiere_Pro",
+      "reference": "https://github.com/xm6018924/BSAI_Premiere_Pro",
+      "files": [
+        "https://github.com/xm6018924/BSAI_Premiere_Pro"
+      ],
+      "install_type": "git-clone",
+      "description": "BSAI Premiere Pro - Timeline-based video editing node for ComfyUI with auto-import, transitions, trim, audio replacement, and ffmpeg merge"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI-FLUX3-ComfyUI",
+      "reference": "https://github.com/xm6018924/BSAI-FLUX3-ComfyUI",
+      "files": [
+        "https://github.com/xm6018924/BSAI-FLUX3-ComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "BSAI FLUX3 ComfyUI Pack: Intel XPU/GPU/NPU adapter + one-click deployment + Chinese-first prompt enhancer for FLUX 3 Image Klein"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI-MOSS-ComfyUI",
+      "reference": "https://github.com/xm6018924/BSAI-MOSS-ComfyUI",
+      "files": [
+        "https://github.com/xm6018924/BSAI-MOSS-ComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI companion plugin for OpenMOSS MOSS-Image: layout prompt enhancer, sampler presets, DMD acceleration nodes"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI-LLM-Strata",
+      "reference": "https://github.com/xm6018924/BSAI-LLM-Strata",
+      "files": [
+        "https://github.com/xm6018924/BSAI-LLM-Strata"
+      ],
+      "install_type": "git-clone",
+      "description": "Local Qwen3.8-Flash-Next 125B MoE for ComfyUI via the Strata engine (OpenAI-compatible endpoint, auto-start)"
+    },
+    {
+      "author": "BSAI",
+      "title": "BSAI-viggle_turbo",
+      "reference": "https://github.com/xm6018924/BSAI-viggle_turbo",
+      "files": [
+        "https://github.com/xm6018924/BSAI-viggle_turbo"
+      ],
+      "install_type": "git-clone",
+      "description": "Qwen-Image-2.1 Viggle Turbo nodes (official port): 6-step resolution-shifted sigma schedule plus a non-destructive runtime side-branch LoRA loader for Qwen-Image-2.1 text-to-image and image-edit workflows"
     },
     {
       "author": "Strix-3D",
@@ -61842,7 +61929,7 @@
     },
     {
       "author": "AceDataCloud",
-      "title": "Suno by Ace Data Cloud",
+      "title": "Suno",
       "id": "ace-suno",
       "reference": "https://github.com/AceDataCloud/SunoComfyUI",
       "files": [
@@ -61850,6 +61937,204 @@
       ],
       "install_type": "git-clone",
       "description": "Generate Suno music through your Ace Data Cloud account, query the same task ID, and load completed audio into ComfyUI. Requires an Ace Data Cloud API key; generation consumes Credits. Cloud API only, with no local model or GPU needed."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Ace Chat",
+      "id": "ace-chat",
+      "reference": "https://github.com/AceDataCloud/AceChatComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/AceChatComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "List chat model IDs and send chat messages from a ComfyUI workflow. Requires an Ace Data Cloud API key. Chat requests are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Face Transform",
+      "id": "face-transform",
+      "reference": "https://github.com/AceDataCloud/FaceTransformComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/FaceTransformComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Analyze or transform a face in a supplied image. Requires an Ace Data Cloud API key. Image requests are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Fish Audio",
+      "id": "fish-audio",
+      "reference": "https://github.com/AceDataCloud/FishAudioComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/FishAudioComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate speech with Fish Audio and retrieve the resulting audio. Requires an Ace Data Cloud API key. Generation is metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Flux",
+      "id": "flux",
+      "reference": "https://github.com/AceDataCloud/FluxComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/FluxComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Create images with FLUX through the hosted API. Requires an Ace Data Cloud API key. Generation is metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Google Search",
+      "id": "google-search",
+      "reference": "https://github.com/AceDataCloud/GoogleSearchComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/GoogleSearchComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Search Google from a workflow and return structured results. Requires an Ace Data Cloud API key. Searches are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Grok",
+      "id": "grok",
+      "reference": "https://github.com/AceDataCloud/GrokComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/GrokComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate Grok videos and retrieve the result of a submitted task. Requires an Ace Data Cloud API key. Generation is metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Happy Horse",
+      "id": "happy-horse",
+      "reference": "https://github.com/AceDataCloud/HappyHorseComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/HappyHorseComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate and edit Happy Horse videos and retrieve the original task. Requires an Ace Data Cloud API key. Video requests are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Kling",
+      "id": "kling",
+      "reference": "https://github.com/AceDataCloud/KlingComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/KlingComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate or edit Kling videos and retrieve task results. Requires an Ace Data Cloud API key. Video requests are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Midjourney",
+      "id": "midjourney",
+      "reference": "https://github.com/AceDataCloud/MidjourneyComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/MidjourneyComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate Midjourney images and retrieve the original task. Requires an Ace Data Cloud API key. Generation is metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "MiniMax H3",
+      "id": "ace-minimax-h3",
+      "reference": "https://github.com/AceDataCloud/MiniMaxH3ComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/MiniMaxH3ComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate MiniMax H3 videos and retrieve task results. Requires an Ace Data Cloud API key. Generation is metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Nano Banana",
+      "id": "nano-banana",
+      "reference": "https://github.com/AceDataCloud/NanoBananaComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/NanoBananaComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate or edit images with Nano Banana and load completed images. Requires an Ace Data Cloud API key. Image requests are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Qwen Image",
+      "id": "qwen-image",
+      "reference": "https://github.com/AceDataCloud/QwenImageComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/QwenImageComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate or edit an image with Qwen Image. Requires an Ace Data Cloud API key. Image requests are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Seedance",
+      "id": "ace-seedance",
+      "reference": "https://github.com/AceDataCloud/SeedanceComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/SeedanceComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate a Seedance video and load the completed video from its task ID. Requires an Ace Data Cloud API key. Generation is metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Seedream",
+      "id": "seedream",
+      "reference": "https://github.com/AceDataCloud/SeedreamComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/SeedreamComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Create, edit or decompose images with Seedream. Requires an Ace Data Cloud API key. Image requests are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Veo",
+      "id": "veo",
+      "reference": "https://github.com/AceDataCloud/VeoComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/VeoComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate a Veo video and check its task status. Requires an Ace Data Cloud API key. Generation is metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "Wan",
+      "id": "wan",
+      "reference": "https://github.com/AceDataCloud/WanComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/WanComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate Wan videos and retrieve task results. Requires an Ace Data Cloud API key. Generation is metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "ACE Music",
+      "id": "ace-acemusic",
+      "reference": "https://github.com/AceDataCloud/ACEMusicComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/ACEMusicComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate ACE Music songs and lyrics, import reference assets, and retrieve results by task ID. Requires an Ace Data Cloud API key. Generation and reference imports are metered."
+    },
+    {
+      "author": "AceDataCloud",
+      "title": "GPT Image",
+      "id": "gpt-image",
+      "reference": "https://github.com/AceDataCloud/GPTImageComfyUI",
+      "files": [
+        "https://github.com/AceDataCloud/GPTImageComfyUI"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate and edit images with GPT Image, retrieve task results, and load the resulting images in ComfyUI. Requires an Ace Data Cloud API key. Generation and editing are metered."
     },
     {
       "author": "NotUsingGithub",
@@ -62035,11 +62320,11 @@
     },
     {
       "author": "deepratna-awale",
-      "title": "AutoExpress",
+      "title": "Emotica",
       "id": "autoexpress",
-      "reference": "https://github.com/deepratna-awale/AutoExpress",
+      "reference": "https://github.com/deepratna-awale/Emotica",
       "files": [
-        "https://github.com/deepratna-awale/AutoExpress"
+        "https://github.com/deepratna-awale/Emotica"
       ],
       "install_type": "git-clone",
       "description": "Nodes for generating a character's facial expressions: expression prompt lists per model family (Danbooru, e621, Pony, Illustrious, SDXL, natural language) for Impact Pack FaceDetailer, expression LoRA loading, saving by expression name, and a labelled sprite sheet."
@@ -62326,7 +62611,7 @@
         "https://github.com/PSA-Team-source/comfyui-uberllm"
       ],
       "install_type": "git-clone",
-      "description": "Nodes for text-to-video, image-to-video, image generation and image editing through the UberLLM API (Veo 3.1, Kling, Seedance, Wan, Hailuo, Flux, Seedream, Nano Banana and more). You need your own UberLLM API key and prepaid credit; UberLLM bills the calls. No extra dependencies."
+      "description": "Nodes for text-to-video, image-to-video, image generation and image editing through the MartLLM API (Veo 3.1, Kling, Seedance, Wan, Hailuo, Flux, Seedream, Nano Banana and more). You need your own MartLLM API key and prepaid credit; MartLLM bills the calls. No extra dependencies."
     },
     {
       "author": "E2GO",
@@ -62360,14 +62645,44 @@
       "description": "Seren Sampler: momentum-predicted, tolerance-controlled rectified flow sampling, for ComfyUI (Anima family)"
     },
     {
-      "author": "meareabc",
-      "title": "MiniMax H3 Spatial Guide",
-      "reference": "https://github.com/meareabc/ComfyUI-MiniMaxH3-SpatialGuide",
+      "author": "seren-alegro",
+      "title": "Adaptive Flow",
+      "reference": "https://github.com/seren-alegro/ComfyUI-AdaptiveFlow",
       "files": [
-        "https://github.com/meareabc/ComfyUI-MiniMaxH3-SpatialGuide"
+        "https://github.com/seren-alegro/ComfyUI-AdaptiveFlow"
       ],
       "install_type": "git-clone",
-      "description": "Native-size spatial guides and drag positioning for MiniMax H3 in ComfyUI"
+      "description": "Tolerance-driven adaptive step sampler for rectified flow, for ComfyUI (Anima family)"
+    },
+    {
+      "author": "seren-alegro",
+      "title": "Sampler Ideas",
+      "reference": "https://github.com/seren-alegro/ComfyUI-IdeaForge",
+      "files": [
+        "https://github.com/seren-alegro/ComfyUI-IdeaForge"
+      ],
+      "install_type": "git-clone",
+      "description": "Standalone samplers built from published mathematical concepts (overshooting, embedded-error guidance, Taylor expansion, schedule warping, density probing). Ideas referenced, implementations original."
+    },
+    {
+      "author": "seren-alegro",
+      "title": "Flow Momentum Sampler",
+      "reference": "https://github.com/seren-alegro/ComfyUI-FlowMomentum",
+      "files": [
+        "https://github.com/seren-alegro/ComfyUI-FlowMomentum"
+      ],
+      "install_type": "git-clone",
+      "description": "Rectified-flow sampler with velocity momentum (EMA) for ComfyUI, tuned for Anima"
+    },
+    {
+      "author": "seren-alegro",
+      "title": "Trajectory Branch",
+      "reference": "https://github.com/seren-alegro/ComfyUI-TrajBranch",
+      "files": [
+        "https://github.com/seren-alegro/ComfyUI-TrajBranch"
+      ],
+      "install_type": "git-clone",
+      "description": "Branch a rectified-flow sampling trajectory mid-flight and resume it with new settings, for ComfyUI (Anima family)"
     },
     {
       "author": "MaxNotorio",
@@ -62411,14 +62726,14 @@
     },
     {
       "author": "Statite",
-      "title": "ComfyUI-SpecAR",
+      "title": "ComfyUI-StrideAR",
       "id": "comfyui-specar",
-      "reference": "https://github.com/statite-ai/ComfyUI-SpecAR",
+      "reference": "https://github.com/statite-ai/ComfyUI-StrideAR",
       "files": [
-        "https://github.com/statite-ai/ComfyUI-SpecAR"
+        "https://github.com/statite-ai/ComfyUI-StrideAR"
       ],
       "install_type": "git-clone",
-      "description": "SpecAR: Training-free 2.04x-2.81x speedup on Krea Realtime 14B + Self-Forcing 1.3B (up to 23.1 FPS real-time on B200, 2.67x on H100) with lazy target KV caching and low-VRAM offload."
+      "description": "StrideAR: Training-free 2.04x-2.81x speedup on Krea Realtime 14B + Self-Forcing 1.3B (up to 23.1 FPS real-time on B200, 2.67x on H100) with lazy target KV caching and low-VRAM offload."
     },
     {
       "author": "bi-toru-to",
@@ -62460,6 +62775,1453 @@
       ],
       "install_type": "git-clone",
       "description": "Separate any image into editable layers with background inpainting using Image to Layers (https://www.imagetolayers.com)."
+    },
+    {
+      "author": "Iridio",
+      "title": "Iridio Nodes",
+      "id": "iridio-nodes",
+      "reference": "https://github.com/Iridio/comfyui-iridio-nodes",
+      "files": [
+        "https://github.com/Iridio/comfyui-iridio-nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Circular TXT prompt sequences with browser upload, queue-time advancement, and used-prompt metadata."
+    },
+    {
+      "author": "ModelRunner",
+      "title": "ModelRunner Nodes",
+      "id": "modelrunner",
+      "reference": "https://github.com/modelrunner/modelrunner-comfyui",
+      "files": [
+        "https://github.com/modelrunner/modelrunner-comfyui"
+      ],
+      "install_type": "git-clone",
+      "description": "Run hosted image, video, audio and 3D models from ComfyUI with a ModelRunner API key. One typed node per model. (No GPU Required)"
+    },
+    {
+      "author": "an80sPWNstar",
+      "title": "MiniMax H3 Image Batch",
+      "id": "comfyui-h3-image-batch",
+      "reference": "https://github.com/an80sPWNstar/comfyui-h3-image-batch",
+      "files": [
+        "https://github.com/an80sPWNstar/comfyui-h3-image-batch"
+      ],
+      "install_type": "git-clone",
+      "description": "Batch size above 1 for MiniMax H3 Image, P-H3-Image and MiniMax H3 video: runs the model once per batch item, and saves batched video as separate clips with their own audio."
+    },
+    {
+      "author": "an80sPWNstar",
+      "title": "ComfyUI Watcher",
+      "id": "comfyui-watcher",
+      "reference": "https://github.com/an80sPWNstar/ComfyUI-Watcher",
+      "files": [
+        "https://github.com/an80sPWNstar/ComfyUI-Watcher"
+      ],
+      "install_type": "git-clone",
+      "description": "Progress nodes for your ComfyUI canvas: step, speed, time running, time left and VRAM, in a node you place anywhere on your graph."
+    },
+    {
+      "author": "gxwprince",
+      "title": "ComfyUI Model Preview Hover",
+      "reference": "https://github.com/gxwprince/ComfyUI_Model_Preview",
+      "files": [
+        "https://github.com/gxwprince/ComfyUI_Model_Preview"
+      ],
+      "install_type": "git-clone",
+      "description": "A UI extension that shows a preview popup of the model's cover image when you hover over a model name in loaders (Checkpoint, LoRA, UNET, etc.)."
+    },
+    {
+      "author": "NikoDemon80",
+      "title": "Prompt Architect",
+      "reference": "https://github.com/NikoDemon80/comfyui-prompt-architect",
+      "files": [
+        "https://github.com/NikoDemon80/comfyui-prompt-architect"
+      ],
+      "install_type": "git-clone",
+      "description": "A visual prompt construction system for ComfyUI. Build prompts with draggable color-coded categories, tag pills, age slider, free text blocks, tag groups, live preview with tag and character count, and full state persistence."
+    },
+    {
+      "author": "rasmont",
+      "title": "Force PyTorch Attention (xformers fix)",
+      "reference": "https://github.com/RasmonT/comfyui-force-pytorch-attention",
+      "files": [
+        "https://github.com/RasmonT/comfyui-force-pytorch-attention"
+      ],
+      "install_type": "git-clone",
+      "description": "Force PyTorch attention for a single model. Fixes 'No operator found for memory_efficient_attention_forward' on RTX 50xx with xformers (e.g. Qwen-Image 2.1) without disabling xformers globally."
+    },
+    {
+      "author": "yamoon-jjang",
+      "title": "Ultra Qwen Image Editor + PiD",
+      "reference": "https://github.com/Yamoon-jjang/comfyui-Ultra-Qwen-Image-Editor",
+      "files": [
+        "https://github.com/Yamoon-jjang/comfyui-Ultra-Qwen-Image-Editor"
+      ],
+      "install_type": "git-clone",
+      "description": "Qwen 2511/2.1 and MiniMax H3 Image multi-reference editor for ComfyUI, with optional Qwen PiD upscale"
+    },
+    {
+      "author": "seren",
+      "title": "Anima Artist Blend",
+      "reference": "https://github.com/seren-alegro/ComfyUI-AnimaArtistBlend",
+      "files": [
+        "https://github.com/seren-alegro/ComfyUI-AnimaArtistBlend"
+      ],
+      "install_type": "git-clone",
+      "description": "Blend multiple artist tags in Qwen3 0.6B hidden-state space for Anima (private test)"
+    },
+    {
+      "author": "rasmont",
+      "title": "LoRA Preset (saved in workflow)",
+      "reference": "https://github.com/RasmonT/comfyui-workflow-lora-presets",
+      "files": [
+        "https://github.com/RasmonT/comfyui-workflow-lora-presets"
+      ],
+      "install_type": "git-clone",
+      "description": "LoRA presets saved INSIDE the workflow. One dropdown applies a whole LoRA combo; right-click to save your enabled LoRA loaders as a preset, edit, import or share. Anyone who loads your workflow gets your presets."
+    },
+    {
+      "author": "perfectgf",
+      "title": "ComfyUI Krea2 Enhancer",
+      "reference": "https://github.com/perfectgf/ComfyUI-Krea2-Enhancer",
+      "files": [
+        "https://github.com/perfectgf/ComfyUI-Krea2-Enhancer"
+      ],
+      "install_type": "git-clone",
+      "description": "Krea2 Turbo Enhancement Nodes"
+    },
+    {
+      "author": "israeldelamoicjardin",
+      "title": "Auto LoRA Prompt Plot",
+      "reference": "https://github.com/israeldelamoicjardin/comfyui-auto-lora-prompt-plot",
+      "files": [
+        "https://github.com/israeldelamoicjardin/comfyui-auto-lora-prompt-plot"
+      ],
+      "install_type": "git-clone",
+      "description": "Apply multiple LoRAs with matching trigger-word prompts in ComfyUI."
+    },
+    {
+      "author": "daniel-ang",
+      "title": "Torch Legacy",
+      "reference": "https://github.com/daniel-ang/ComfyUI-Torch-Legacy",
+      "files": [
+        "https://github.com/daniel-ang/ComfyUI-Torch-Legacy"
+      ],
+      "install_type": "git-clone",
+      "description": "Reproduce torch 2.8.0+cu129 CUDA numerics on newer torch, so MiniMax Music 3 / YuE2 seeds give the same songs as before the torch upgrade."
+    },
+    {
+      "author": "AinJuZen",
+      "title": "ComfyUI-ModelMirror",
+      "reference": "https://github.com/AinJuZen/ComfyUI-ModelMirror",
+      "files": [
+        "https://github.com/AinJuZen/ComfyUI-ModelMirror"
+      ],
+      "install_type": "git-clone",
+      "description": "Fills in missing models through a configurable mirror (hf-mirror by default): detects missing model files in the current workflow, resolves each to its official HuggingFace repo by filename, and downloads them into the correct models/ folder with resume support. Writes only inside models/ (validated allowlist, no path traversal). Does not patch any official ComfyUI file."
+    },
+    {
+      "author": "jutsuhq",
+      "title": "ComfyUI-Higgsfield",
+      "id": "comfyui-higgsfield",
+      "reference": "https://github.com/jutsuhq/ComfyUI-Higgsfield",
+      "files": [
+        "https://github.com/jutsuhq/ComfyUI-Higgsfield"
+      ],
+      "install_type": "git-clone",
+      "description": "Higgsfield API video nodes: Seedance 2.5 and Kling 4.0 (text-to-video and image-to-video) and Genjutsu motion transfer, with your own API key. Each node shows its price and stops before submitting if the estimate is above max_cost_usd."
+    },
+    {
+      "author": "codalanguez",
+      "title": "CodaComfy Nodes",
+      "id": "coda-comfy-tools",
+      "reference": "https://github.com/codalanguez/CodaComfy-Nodes",
+      "files": [
+        "https://github.com/codalanguez/CodaComfy-Nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "OpenRouter video, on-screen dialogue, cast and frame stacks, and soundtrack generation. Includes a LoRA stack browser, a latent chooser, and seven example video workflows."
+    },
+    {
+      "author": "haryai",
+      "title": "Seedance 2.5 (HaryAI)",
+      "id": "seedance-comfyui",
+      "reference": "https://github.com/haryai-com/seedance-comfyui",
+      "files": [
+        "https://github.com/haryai-com/seedance-comfyui"
+      ],
+      "install_type": "git-clone",
+      "description": "Superseded by HaryAI (comfyui-haryai), which has the same nodes plus chat. Seedance 2.5 video and Seedream / Nano Banana images through the HaryAI API: text to video, first and last frame, reference images, videos and audio, draft mode, text to image and edits. Needs a HaryAI API key in the node's api_key field; requests go to api.haryai.com."
+    },
+    {
+      "author": "haryai",
+      "title": "HaryAI",
+      "id": "comfyui-haryai",
+      "reference": "https://github.com/haryai-com/comfyui-haryai",
+      "files": [
+        "https://github.com/haryai-com/comfyui-haryai"
+      ],
+      "install_type": "git-clone",
+      "description": "Nodes for HaryAI's models: Seedance video (text to video, first and last frame, reference images, videos and audio, draft mode), Seedream and Nano Banana images (text to image and edits), and DeepSeek chat for writing video prompts and storyboards in a workflow. Billed to a HaryAI balance; needs a HaryAI API key in each node's api_key field (saved in the workflow); requests go to api.haryai.com."
+    },
+    {
+      "author": "zhulinyv",
+      "title": "ComfyUI-RiceRabbit-Tools",
+      "reference": "https://github.com/zhulinyv/ComfyUI-RiceRabbit-Tools",
+      "files": [
+        "https://github.com/zhulinyv/ComfyUI-RiceRabbit-Tools"
+      ],
+      "install_type": "git-clone",
+      "description": "RiceRabbit toolbox: prompt editor with Danbooru tag autocomplete, tag-chip modal, wildcard card library and online translation; image compare viewer (slide divider, wheel zoom) that auto-collects every IMAGE output of your Set/Get variables; plus resolution / date / text-join / any-type switch helpers."
+    },
+    {
+      "author": "joykst96",
+      "title": "kludge",
+      "id": "kludge",
+      "reference": "https://github.com/joykst96/comfyui-kludge",
+      "files": [
+        "https://github.com/joykst96/comfyui-kludge"
+      ],
+      "install_type": "git-clone",
+      "description": "Makeshift helper nodes, mostly for Anima (2B / 2.9B): INT8 quantize on load, 2.9B LoRA remap, Spectrum, SPEED, block compile, guider model tracking, SnapRef."
+    },
+    {
+      "author": "Zrn59",
+      "title": "ComfyUI-GGUF-Next",
+      "id": "comfyui-gguf-next",
+      "reference": "https://github.com/Zrn59/ComfyUI-GGUF-Next",
+      "files": [
+        "https://github.com/Zrn59/ComfyUI-GGUF-Next"
+      ],
+      "install_type": "git-clone",
+      "description": "Fork of city96/ComfyUI-GGUF with the same node IDs: all 35 ggml quant types dequantized in torch on the GPU (IQ1/IQ2/IQ3, TQ, MXFP4, NVFP4), any diffusion architecture ComfyUI detects, more text encoders (Gemma 2, Qwen2, Mistral 3, Qwen3-VL incl. 32B, the Gemma 4 encoder of LTX-2.5), and models bigger than RAM kept memory-mapped. Disable the original ComfyUI-GGUF first: both register the same node names."
+    },
+    {
+      "author": "2867297362mjb-sketch",
+      "title": "comfyui-teamorouter",
+      "reference": "https://github.com/2867297362mjb-sketch/comfyui-teamorouter",
+      "files": [
+        "https://github.com/2867297362mjb-sketch/comfyui-teamorouter"
+      ],
+      "install_type": "git-clone",
+      "description": "A chat node for the TeamoRouter API: write or expand prompts, caption an input image with a vision model, or translate text with Claude, GPT, Gemini, DeepSeek, GLM, Kimi or Qwen through one OpenAI-compatible API key. You need your own TeamoRouter API key and prepaid balance. No extra dependencies."
+    },
+    {
+      "author": "alaintural",
+      "title": "SyncTile for MiniMax H3",
+      "id": "synctile-h3",
+      "reference": "https://github.com/alaintural/synctile-h3",
+      "files": [
+        "https://github.com/alaintural/synctile-h3"
+      ],
+      "install_type": "git-clone",
+      "description": "SyncTileRefine takes a MiniMax H3 video to 1080p, 2K or 4K on one 24 GB card. Overlapping tiles are blended in latent space after every sampling step, so the result has no seams. A ready workflow is included."
+    },
+    {
+      "author": "bewizsky",
+      "title": "Eyes4AI Text Repair",
+      "reference": "https://github.com/bewizsky/eyes4ai-text-repair",
+      "files": [
+        "https://github.com/bewizsky/eyes4ai-text-repair"
+      ],
+      "install_type": "git-clone",
+      "description": "Find misspelled text in photos and AI-generated images with Gemini, then use an image-editing workflow to fix localized text and review spelling and style. Includes check-only and SenseNova U1.6 examples."
+    },
+    {
+      "author": "Raykosan (RaykoStudio)",
+      "title": "ComfyUI-RS_WorkspaceManager",
+      "reference": "https://github.com/Raykosan/ComfyUI-RS_WorkspaceManager",
+      "files": [
+        "https://github.com/Raykosan/ComfyUI-RS_WorkspaceManager"
+      ],
+      "install_type": "git-clone",
+      "description": "Workflow Preset Manager and Interface Settings Backup for ComfyUI."
+    },
+    {
+      "author": "assetfeed",
+      "title": "AssetFeed",
+      "reference": "https://github.com/assetfeed/comfyui-assetfeed",
+      "files": [
+        "https://github.com/assetfeed/comfyui-assetfeed"
+      ],
+      "install_type": "git-clone",
+      "description": "Nodes for the AssetFeed API: AssetFeed OCR reads the text in an image, and AssetFeed AI Text Check estimates the AI-written share of an English text. Needs an ASSETFEED_API_KEY environment variable; images and text are sent to api.assetfeed.com; data handling is in the README."
+    },
+    {
+      "author": "ShaoDingBao",
+      "title": "ComfyUI-MoBack",
+      "id": "comfyui-moback",
+      "reference": "https://github.com/ShaoDingBao/ComfyUI-MoBack",
+      "files": [
+        "https://github.com/ShaoDingBao/ComfyUI-MoBack"
+      ],
+      "install_type": "git-clone",
+      "description": "Official native in-process ComfyUI nodes for MoBack (MoBack-Turbo): 4-step mask-free video background replacement and foreground relighting with text (Task A), background image (Task B), or edited-keyframe (Task C) guidance based on Wan 2.2 and Qwen3-VL (Linux & Windows/CUDA). Supports single-file BF16/Scaled-FP8 checkpoints, automatic VRAM offloading, native VIDEO and IMAGE batch I/O, and anchor keyframe extraction."
+    },
+    {
+      "author": "Valentin Klein",
+      "title": "ValiTools",
+      "reference": "https://github.com/vangel76/comfyui-ValiTools",
+      "files": [
+        "https://github.com/vangel76/comfyui-ValiTools"
+      ],
+      "install_type": "git-clone",
+      "description": "ValiTools node collection: VSmartPrompt (Dynamic Prompts with a rich-text editor, reusable variables, switcher conditions, chaining inputs and post-run selection highlighting), VFileRandom (no-repeat random image loader), VRandomSelector (lazy random passthrough of N same-type inputs) and VWaitForVRAM (hold execution until enough VRAM is free)."
+    },
+    {
+      "author": "kama0630-cmyk",
+      "title": "Krea 2 Studio Pack (Multi-Character & Factory)",
+      "id": "krea2-studio-pack",
+      "reference": "https://github.com/kama0630-cmyk/ComfyUI-Krea2-Studio-Pack",
+      "files": [
+        "https://github.com/kama0630-cmyk/ComfyUI-Krea2-Studio-Pack"
+      ],
+      "install_type": "git-clone",
+      "description": "All-in-one ComfyUI custom nodes and workflows for Krea 2: Multi-Character Reference (Face/Outfit separation + Identity Edit V2), 4-Mode Character Factory, 4-Stage Fast Preview & Polish Studio Controllers, and non-destructive V2 RoPE runtime patch."
+    },
+    {
+      "author": "kama0630-cmyk",
+      "title": "SDXL Pro Studio (Fast Preview, Polish & Fooocus Controls)",
+      "id": "sdxl-pro-studio",
+      "reference": "https://github.com/kama0630-cmyk/ComfyUI-SDXL-Pro-Studio",
+      "files": [
+        "https://github.com/kama0630-cmyk/ComfyUI-SDXL-Pro-Studio"
+      ],
+      "install_type": "git-clone",
+      "description": "All-in-one ComfyUI custom nodes and workflow for SDXL: 4-Stage Fast Preview & Polish Switch, 5-part selective SAM detailers, 1.5x refiner & quality finisher, and optional zero-overhead Fooocus 4-in-1 controls."
+    },
+    {
+      "author": "kama0630-cmyk",
+      "title": "FLUX Pro Studio (Fast Preview, Polish & Detail Daemon)",
+      "id": "flux-pro-studio",
+      "reference": "https://github.com/kama0630-cmyk/ComfyUI-FLUX-Pro-Studio",
+      "files": [
+        "https://github.com/kama0630-cmyk/ComfyUI-FLUX-Pro-Studio"
+      ],
+      "install_type": "git-clone",
+      "description": "All-in-one ComfyUI custom nodes and workflows (safetensors & GGUF) for FLUX.1: 4-Stage Fast Preview & Polish Switch, 16-channel resolution presets, Flow-Matching Detail Daemon, 5-part selective SAM detailers, 1.5x refiner & quality finisher, and built-in VRAM cleanup."
+    },
+    {
+      "author": "kama0630-cmyk",
+      "title": "Z-Image Pro Studio (Fast Preview, Polish & Detail Daemon)",
+      "id": "z-image-pro-studio",
+      "reference": "https://github.com/kama0630-cmyk/ComfyUI-Z-Image-Pro-Studio",
+      "files": [
+        "https://github.com/kama0630-cmyk/ComfyUI-Z-Image-Pro-Studio"
+      ],
+      "install_type": "git-clone",
+      "description": "All-in-one ComfyUI custom nodes and workflows (safetensors & GGUF) for Z-Image: 4-Stage Fast Preview & Polish Switch, 16-channel resolution presets, AuraFlow Flow-Matching Detail Daemon, 5-part selective SAM detailers, 1.5x refiner & quality finisher, and built-in VRAM cleanup."
+    },
+    {
+      "author": "kama0630-cmyk",
+      "title": "Wan 2.2 5B Video Studio (Auto-Ratio TI2V, FunControl & 3-Stage Polish)",
+      "id": "wan22-5b-video-studio",
+      "reference": "https://github.com/kama0630-cmyk/ComfyUI-Wan22-5B-Video-Studio",
+      "files": [
+        "https://github.com/kama0630-cmyk/ComfyUI-Wan22-5B-Video-Studio"
+      ],
+      "install_type": "git-clone",
+      "description": "All-in-one ComfyUI custom nodes and unified workflow for Wan 2.2 5B: aspect-ratio auto-sizing (4n+1 frames), lazy Standard TI2V / FunControl mode router, temporal MKL color matching, 3-stage preview-to-2x-48fps polish pipeline, and SageAttention safe fallback."
+    },
+    {
+      "author": "kama0630-cmyk",
+      "title": "FLUX.2 Klein Pro Studio (3-Slot ReferenceLatent, SeedVR2 2K & LED Cockpit)",
+      "id": "flux2-pro-studio",
+      "reference": "https://github.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio",
+      "files": [
+        "https://github.com/kama0630-cmyk/ComfyUI-FLUX2-Pro-Studio"
+      ],
+      "install_type": "git-clone",
+      "description": "All-in-one ComfyUI custom nodes and workflows for FLUX.2 Klein 9B: 1-Click LED Cockpit UI, 3-Slot Bidirectional ReferenceLatent (Face Lock & Outfit Transfer), Seed Variance, DetailDaemon Isolation, 5-part selective SAM detailers, and Unified SeedVR2 3B INT8 1.0x Supersampling / 2K."
+    },
+    {
+      "author": "GenMagic",
+      "title": "GenMagic (450+ AI Models: Image, Video, Speech, Music & Text)",
+      "id": "genmagic",
+      "reference": "https://github.com/yumaheymans/comfyui-genmagic",
+      "files": [
+        "https://github.com/yumaheymans/comfyui-genmagic"
+      ],
+      "install_type": "git-clone",
+      "description": "Five ComfyUI nodes (GenMagicImage, GenMagicVideo, GenMagicSpeech, GenMagicMusic, GenMagicText) calling 450+ AI models (Veo 3.1, Seedance, Wan 3.0, Nano Banana, GPT Image, FLUX, Lyria 3, Claude, GPT) with one pay-as-you-go GENMAGIC_API_KEY. Supports image-to-image and image-to-video; requests are sent to genmagic.co/api/v1."
+    },
+    {
+      "author": "Fablun",
+      "title": "Fablun AI Video & Image (H3 Pro Swap)",
+      "id": "comfyui-fablun",
+      "reference": "https://github.com/Crimson-Pass/ComfyUI-Fablun",
+      "files": [
+        "https://github.com/Crimson-Pass/ComfyUI-Fablun"
+      ],
+      "install_type": "git-clone",
+      "description": "Official ComfyUI custom nodes for Fablun AI Video & Image API: H3 Pro Object & Character Video Swap ($0.025/s), H3 Max, MAGI-2, Seedance 2.5, Kling 4.0, Veo 3.1, FLUX 3, GPT Image 2, video frame extraction, and zero-cost USD quoting."
+    },
+    {
+      "author": "Xabsurd",
+      "title": "ComfyUI-Krea2-LLLite",
+      "id": "comfyui-krea2-lllite",
+      "reference": "https://github.com/Xabsurd/ComfyUI-Krea2-LLLite",
+      "files": [
+        "https://github.com/Xabsurd/ComfyUI-Krea2-LLLite"
+      ],
+      "install_type": "git-clone",
+      "description": "Independent RGB Tile ControlNet (LLLite) inference nodes and optional VAE Color Guide node for Krea 2 (compatible with both krea2_raw and krea2_turbo). Zero extra Python dependencies."
+    },
+    {
+      "author": "Xabsurd",
+      "title": "ComfyUI-MOSS-LLLite",
+      "id": "comfyui-moss-lllite",
+      "reference": "https://github.com/Xabsurd/ComfyUI-MOSS-LLLite",
+      "files": [
+        "https://github.com/Xabsurd/ComfyUI-MOSS-LLLite"
+      ],
+      "install_type": "git-clone",
+      "description": "Anima-style independent RGB LLLite Tile ControlNet inference nodes for MOSS-Image in ComfyUI. Zero extra Python dependencies."
+    },
+    {
+      "author": "loopling",
+      "title": "loopling Video (Seedance, Kling, Muse Video, HappyWan, MAGI-2)",
+      "id": "loopling-video",
+      "reference": "https://github.com/loopling-ai/comfyui-loopling-video",
+      "files": [
+        "https://github.com/loopling-ai/comfyui-loopling-video"
+      ],
+      "install_type": "git-clone",
+      "description": "Seedance 2.5 and 2.0, Kling 4.5, Muse Video 2, HappyWan and MAGI-2 video through the loopling API: text, frames or references to video, edit, extend, and a 480p draft promoted to 1080p or 4k. The model list is read from the API. One key from the environment, no extra packages."
+    },
+    {
+      "author": "wyun100",
+      "title": "WanYou Video & Image API (Seedance 2.5/2.6, Wan 3.0, MiniMax H3, Kling 4.5, GPT Image 2.6, Seedream 5.5)",
+      "id": "comfyui-wanyou-api",
+      "reference": "https://github.com/wyun100/ComfyUI-WanYou-API",
+      "files": [
+        "https://github.com/wyun100/ComfyUI-WanYou-API"
+      ],
+      "install_type": "git-clone",
+      "description": "Unified AI video, image & audio nodes via lxmone.xyz: Seedance 2.5 / 2.6 (即梦/豆包), Wan 3.0 (万相), MiniMax H3 (海螺), Kling 4.5 (可灵), PixVerse v7, HappyWan, Grok Video, GPT Image 2.6, Seedream 5.5, Nano Banana 3, live model catalog & shot chaining."
+    },
+    {
+      "author": "ClipRelay AI",
+      "title": "ClipRelay AI Video & Image Nodes",
+      "id": "cliprelay-comfyui-nodes",
+      "reference": "https://github.com/cliprelay-ai/cliprelay-comfyui-nodes",
+      "files": [
+        "https://github.com/cliprelay-ai/cliprelay-comfyui-nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Official ComfyUI custom nodes for ClipRelay AI: Seedance 2.5, HappyWan (up to 45s), Kling 4.0, Wan 3.0, Seedream 5.5, Nano Banana Pro, and GPT Image 2.6 via one pay-as-you-go API key with 100% auto-refund on failed tasks."
+    },
+    {
+      "author": "ArcAnima",
+      "title": "SnapRef",
+      "reference": "https://github.com/ArcAnima/SnapRef",
+      "files": [
+        "https://github.com/ArcAnima/SnapRef"
+      ],
+      "install_type": "git-clone",
+      "description": "SnapRef: a reference adapter for Anima. Give Anima one picture of a character and write only the scene."
+    },
+    {
+      "author": "femanzo",
+      "title": "ComfyUI User Profiles",
+      "id": "comfyui-user-profiles",
+      "reference": "https://github.com/femanzo/comfyui-user-profiles",
+      "files": [
+        "https://github.com/femanzo/comfyui-user-profiles"
+      ],
+      "install_type": "git-clone",
+      "description": "Private profiles with their own input and output folders. Files of password-protected profiles are encrypted (AES-256-GCM) while the profile is locked, with a lock screen, automatic locking and crash recovery."
+    },
+    {
+      "author": "LatrixLabs",
+      "title": "ComfyUI-ObsSplat",
+      "id": "comfyui-obssplat",
+      "reference": "https://github.com/latrixlabs/ComfyUI-ObsSplat",
+      "files": [
+        "https://github.com/latrixlabs/ComfyUI-ObsSplat"
+      ],
+      "install_type": "git-clone",
+      "description": "Continuous space-time video super-resolution nodes for ObsSplat (20.21M params): simultaneous 2x/4x/6x/8x upscaling and 1x-8x frame interpolation, VRAM-aware auto-tiling, ROI zoom, LoRA adapters, and Linux/Windows support."
+    },
+    {
+      "author": "expen",
+      "title": "ComfyUI-Expen",
+      "reference": "https://github.com/expen7766-art/ComfyUI-Expen",
+      "files": [
+        "https://github.com/expen7766-art/ComfyUI-Expen"
+      ],
+      "install_type": "git-clone",
+      "description": "Quality-of-life workflow tools for ComfyUI: Run Button, Open Folder, Clear Previews, Revert to Saved, plus tile helpers for tiled upscaling."
+    },
+    {
+      "author": "thieuhoangviet",
+      "title": "ComfyUI-XAPIKEY (Unified LLM, 4K Image & XVoice TTS)",
+      "id": "comfyui-xapikey",
+      "reference": "https://github.com/thieuhoangviet/ComfyUI-XAPIKEY",
+      "files": [
+        "https://github.com/thieuhoangviet/ComfyUI-XAPIKEY"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom nodes for X-APIKEY integrating OpenAI-compatible LLM prompt enhancement, 4K image generation, XVoice speech synthesis, and live model inspection."
+    },
+    {
+      "author": "DenisKochetov",
+      "title": "ComfyUI-FLiTo",
+      "id": "flito",
+      "reference": "https://github.com/DenisKochetov/ComfyUI-FLiTo",
+      "files": [
+        "https://github.com/DenisKochetov/ComfyUI-FLiTo"
+      ],
+      "install_type": "git-clone",
+      "description": "Fast one-step image-to-3D with Apple FLiTo, interactive Gaussian splat preview, and a workflow for colored mesh and GLB export. Requires an NVIDIA CUDA GPU with BF16 support. Model licensed for non-commercial research."
+    },
+    {
+      "author": "ModelPop AI",
+      "title": "ModelPop AI Multimodal API Nodes",
+      "id": "comfyui-modelpop",
+      "reference": "https://github.com/modelpop-ai/comfyui-modelpop",
+      "files": [
+        "https://github.com/modelpop-ai/comfyui-modelpop"
+      ],
+      "install_type": "git-clone",
+      "description": "Official ComfyUI custom nodes for ModelPop AI (https://modelpop.dev): dynamic /api/pricing discovery and custom_model_id for Seedance 2.5 (Flash & Native 4K), MiniMax-H3 (9 free reference images), GPT Image 2.6, Nano Banana Pro/2.1/3, Seedream 5.5, Midjourney V8.2/V7 REST (no Discord), Wan 3.0, HappyWan, and Grok Imagine Video 1.5 — pay-as-you-go with no charge for failed generations."
+    },
+    {
+      "author": "ck1387",
+      "title": "ComfyUI-Luroa-Character-Sheet",
+      "id": "comfyui-luroa-character-sheet",
+      "reference": "https://github.com/ck1387/luroa-character-sheet-mcp",
+      "files": [
+        "https://github.com/ck1387/luroa-character-sheet-mcp"
+      ],
+      "install_type": "git-clone",
+      "description": "Zero-dependency ComfyUI node pack and MCP helper for consistent multi-view character sheet specs, outfit-lock prompt matrices, and storyboard continuity frames."
+    },
+    {
+      "author": "getapi-pro",
+      "title": "GetAPI AI Video & Image Nodes",
+      "id": "getapi-comfyui-nodes",
+      "reference": "https://github.com/getapi-pro/getapi-comfyui-nodes",
+      "files": [
+        "https://github.com/getapi-pro/getapi-comfyui-nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "MIT-licensed ComfyUI custom nodes (6 nodes + 2 example workflows) for Seedance 2.5, Kling 4.0, Wan 3.0, MiniMax H3, Nano Banana 3, Qwen-Image 3.0 Pro, and /v1/generation per-call usage receipts. Supports image/tensor inputs, async task polling, and GETAPI_API_KEY configuration."
+    },
+    {
+      "author": "detongz",
+      "title": "Comfy Eval Bench",
+      "id": "comfy-eval-bench",
+      "reference": "https://github.com/detongz/comfy-eval-bench",
+      "files": [
+        "https://github.com/detongz/comfy-eval-bench"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom node (EvalMetadataLogger) for structured .eval.json sidecar logging alongside outputs, paired with a zero-dependency Python 3.8+ fixed-seed batch evaluation runner and local HTML pairwise A/B blind-review board for LoRA and ControlNet workflows."
+    },
+    {
+      "author": "flamin-galah",
+      "title": "Flamin Galah",
+      "id": "comfyui-flamin-galah",
+      "reference": "https://github.com/flamin-galah/ComfyUI-Flamin-Galah",
+      "files": [
+        "https://github.com/flamin-galah/ComfyUI-Flamin-Galah"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI nodes that write MiniMax H3 T2VA, I2VA and Ref2VA prompts from filmmaker fields and up to eight reference stills, via local Ollama or the xAI Grok API. Every node outputs h3_prompt."
+    },
+    {
+      "author": "yar3333",
+      "title": "SillyTalk Image Generation",
+      "reference": "https://github.com/yar3333/comfyui-sillytalk",
+      "files": [
+        "https://github.com/yar3333/comfyui-sillytalk"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom node that generates pictures for the SillyTalk chat app: a prompt, reference images and a model code in, a finished PNG out — the server picks which GPU runs it"
+    },
+    {
+      "author": "umisetokikaze",
+      "title": "ComfyUI-Preview-Enhancer",
+      "reference": "https://github.com/umisetokikaze/ComfyUI-Preview-Enhancer",
+      "files": [
+        "https://github.com/umisetokikaze/ComfyUI-Preview-Enhancer"
+      ],
+      "install_type": "git-clone",
+      "description": "Inspect original Preview Image and Save Image outputs at device-pixel resolution in ComfyUI."
+    },
+    {
+      "author": "TomXPRIME",
+      "title": "ComfyUI CL Tagger v2",
+      "reference": "https://github.com/TomXPRIME/ComfyUI-CL-Tagger-V2",
+      "files": [
+        "https://github.com/TomXPRIME/ComfyUI-CL-Tagger-V2"
+      ],
+      "install_type": "git-clone",
+      "description": "A ComfyUI custom node for cella110n/cl_tagger_v2."
+    },
+    {
+      "author": "timesaver",
+      "title": "TS Nodes Wizard",
+      "reference": "https://github.com/AlexYez/comfyui-ts-nodes-vizard",
+      "files": [
+        "https://github.com/AlexYez/comfyui-ts-nodes-vizard"
+      ],
+      "install_type": "git-clone",
+      "description": "Client-side Russian reference for ComfyUI nodes"
+    },
+    {
+      "author": "SunnyBSK",
+      "title": "ComfyUI ProfilePlus",
+      "reference": "https://github.com/SunnyBSK/ComfyUI-ProfilePlus",
+      "files": [
+        "https://github.com/SunnyBSK/ComfyUI-ProfilePlus"
+      ],
+      "install_type": "git-clone",
+      "description": "Low-overhead node profiling and targeted operator traces for ComfyUI"
+    },
+    {
+      "author": "statsu",
+      "title": "WFS Games",
+      "reference": "https://github.com/ketle-man/ComfyUI-WFS-Games",
+      "files": [
+        "https://github.com/ketle-man/ComfyUI-WFS-Games"
+      ],
+      "install_type": "git-clone",
+      "description": "Game pack for ComfyUI Workflow Studio. Adds a Game tab to Workflow Studio: play mini games and generate images from the prompts you earn."
+    },
+    {
+      "author": "sparklingcoffee777",
+      "title": "Anima-2.9B blocks patch",
+      "reference": "https://github.com/sparklingcoffee777/ComfyUI-Anima-2.9B-blocksPatch",
+      "files": [
+        "https://github.com/sparklingcoffee777/ComfyUI-Anima-2.9B-blocksPatch"
+      ],
+      "install_type": "git-clone",
+      "description": "Load-time patch so ComfyUI loads depth-expanded Anima models (Anima-2.9B, 40 blocks) correctly instead of silently truncating them to 28 blocks."
+    },
+    {
+      "author": "ShiroEirin",
+      "title": "ComfyUI OpenAI Adapter",
+      "reference": "https://github.com/ShiroEirin/ComfyUI-OpenAI-Adapter",
+      "files": [
+        "https://github.com/ShiroEirin/ComfyUI-OpenAI-Adapter"
+      ],
+      "install_type": "git-clone",
+      "description": "Serve ComfyUI workflows through the OpenAI Images API — no bridge process, no extra port."
+    },
+    {
+      "author": "saitec",
+      "title": "Do It Comfy",
+      "reference": "https://github.com/saitec/do-it-comfy",
+      "files": [
+        "https://github.com/saitec/do-it-comfy"
+      ],
+      "install_type": "git-clone",
+      "description": "Do It Comfy: 284 GPU-tested ComfyUI recipes behind six MCP tools, so AI agents can make images, video, sound and 3D on your GPU."
+    },
+    {
+      "author": "philipphaunstetter",
+      "title": "MacMonitor",
+      "reference": "https://github.com/philipphaunstetter/ComfyUI-MacMonitor",
+      "files": [
+        "https://github.com/philipphaunstetter/ComfyUI-MacMonitor"
+      ],
+      "install_type": "git-clone",
+      "description": "Live system performance monitor (CPU, RAM, MPS VRAM, generation time) for ComfyUI on Apple Silicon."
+    },
+    {
+      "author": "OsanRey",
+      "title": "YP TagForge Plus",
+      "reference": "https://github.com/OsanRey/ComfyUI-YP-TagForge-Plus",
+      "files": [
+        "https://github.com/OsanRey/ComfyUI-YP-TagForge-Plus"
+      ],
+      "install_type": "git-clone",
+      "description": "Tag suggestions, Russian translations, related tags and prompt formatting for ComfyUI."
+    },
+    {
+      "author": "obsxrver",
+      "title": "ComfyUI Multi-GPU Orchestrator",
+      "reference": "https://github.com/obsxrver/ComfyUI-MultiGPU-Orchestrator",
+      "files": [
+        "https://github.com/obsxrver/ComfyUI-MultiGPU-Orchestrator"
+      ],
+      "install_type": "git-clone",
+      "description": "Multi GPU parallel queuing for ComfyUI. Keep all GPUs busy from one ComfyUI session by automatically dispatching workflows across every CUDA device."
+    },
+    {
+      "author": "nicoplv",
+      "title": "comfyui-simple-api",
+      "reference": "https://github.com/nicoplv/ComfyUI-Simple-API",
+      "files": [
+        "https://github.com/nicoplv/ComfyUI-Simple-API"
+      ],
+      "install_type": "git-clone",
+      "description": "A ComfyUI plugin providing a small LAN upload API."
+    },
+    {
+      "author": "neuregex",
+      "title": "Freefield",
+      "reference": "https://github.com/neuregex/ComfyUI-freefield",
+      "files": [
+        "https://github.com/neuregex/ComfyUI-freefield"
+      ],
+      "install_type": "git-clone",
+      "description": "Freefield's 117 image, video, VFX and audio apps inside ComfyUI: browse them in a sidebar tab, download their open-weight models and open each one as a workflow with its example."
+    },
+    {
+      "author": "nemurico",
+      "title": "Photoshop AI Diffusion Bridge",
+      "reference": "https://github.com/NemuriCo/PhotoshopAIDiffusion-Bridge",
+      "files": [
+        "https://github.com/NemuriCo/PhotoshopAIDiffusion-Bridge"
+      ],
+      "install_type": "git-clone",
+      "description": "Connects the Photoshop AI Diffusion plugin to a local ComfyUI installation."
+    },
+    {
+      "author": "modbender",
+      "title": "Fal-Gateway",
+      "reference": "https://github.com/modbender/ComfyUI-Fal-Gateway",
+      "files": [
+        "https://github.com/modbender/ComfyUI-Fal-Gateway"
+      ],
+      "install_type": "git-clone",
+      "description": "Schema-driven ComfyUI gateway for fal.ai — nine unified nodes covering text/image/reference-to-video, text/image/reference-to-image, upscale, plus T2T and I2T. Auto-populates from fal's model catalog (and OpenRouter's vision-capable LLMs for I2T). New models appear in the dropdown automatically — no per-model code required."
+    },
+    {
+      "author": "mintxmax",
+      "title": "Mintxmax",
+      "reference": "https://github.com/mintxmax/ComfyUI-Mintxmax",
+      "files": [
+        "https://github.com/mintxmax/ComfyUI-Mintxmax"
+      ],
+      "install_type": "git-clone",
+      "description": "Creative ComfyUI nodes for designers and AI creators: model loading, workflow utilities, image viewing and product artwork restoration."
+    },
+    {
+      "author": "mgkgng",
+      "title": "Generative Trajectory Explorer",
+      "reference": "https://github.com/mgkgng/ComfyUI-GTE",
+      "files": [
+        "https://github.com/mgkgng/ComfyUI-GTE"
+      ],
+      "install_type": "git-clone",
+      "description": "Interactive trajectory exploration for text2img generation. Intermediate results preview, branch selection, variation controls."
+    },
+    {
+      "author": "mercu-lore",
+      "title": "Workflow Background",
+      "reference": "https://github.com/zaum/comfyui-workflow-background",
+      "files": [
+        "https://github.com/zaum/comfyui-workflow-background"
+      ],
+      "install_type": "git-clone",
+      "description": "Per-workflow canvas background images for ComfyUI (frontend extension, no nodes)."
+    },
+    {
+      "author": "macroxie04",
+      "title": "Server Model Downloader",
+      "reference": "https://github.com/MacroXie04/comfyui-server-model-downloader",
+      "files": [
+        "https://github.com/MacroXie04/comfyui-server-model-downloader"
+      ],
+      "install_type": "git-clone",
+      "description": "Secure, verified server-side model downloads for ComfyUI workflows"
+    },
+    {
+      "author": "Lotargo",
+      "title": "Krea 2 SM75 Accelerator",
+      "reference": "https://github.com/Lotargo/ComfyUI-Krea2-SM75",
+      "files": [
+        "https://github.com/Lotargo/ComfyUI-Krea2-SM75"
+      ],
+      "install_type": "git-clone",
+      "description": "Guarded, RGB-identical FP16 CUDA acceleration for supported Krea 2 workflows on NVIDIA Turing (SM75). Automatic startup patch (no graph node)."
+    },
+    {
+      "author": "linchwe",
+      "title": "ComfyUI-HairDeck-Compat",
+      "reference": "https://github.com/Linchwe/ComfyUI-HairDeck-Compat",
+      "files": [
+        "https://github.com/Linchwe/ComfyUI-HairDeck-Compat"
+      ],
+      "install_type": "git-clone",
+      "description": "Helper for ComfyUI-HairDeck: runs it on RTX 20 series and older (FP32 fallback), without triton-windows and with setuptools 81+. Adds no nodes and does not change HairDeck's files."
+    },
+    {
+      "author": "landian01",
+      "title": "comfyui-dat-attention-cache",
+      "reference": "https://github.com/landian01/ComfyUI-DAT-Attention-Cache",
+      "files": [
+        "https://github.com/landian01/ComfyUI-DAT-Attention-Cache"
+      ],
+      "install_type": "git-clone",
+      "description": "Device-local mask caching and FP32 layout acceleration for Spandrel DAT upscalers in ComfyUI"
+    },
+    {
+      "author": "kelsjon3",
+      "title": "Model Directory Headers",
+      "reference": "https://github.com/kelsjon3/comfyui-model-dir-headers",
+      "files": [
+        "https://github.com/kelsjon3/comfyui-model-dir-headers"
+      ],
+      "install_type": "git-clone",
+      "description": "Shows the source directories of model / file-selection dropdowns at the top of the dropdown."
+    },
+    {
+      "author": "jorge-miranda",
+      "title": "ImissNuke",
+      "reference": "https://github.com/jorge-miranda-cherem/comfyui-imissnuke",
+      "files": [
+        "https://github.com/jorge-miranda-cherem/comfyui-imissnuke"
+      ],
+      "install_type": "git-clone",
+      "description": "Nuke-style node graph for ComfyUI: Nuke hotkeys (Tab, F, D, Shift+Q, Ctrl+Shift+X…), straight Nuke pipes, groups as backdrops, remappable keys and presets. No Python nodes, zero dependencies."
+    },
+    {
+      "author": "jkaarlehto",
+      "title": "Route Probe",
+      "reference": "https://github.com/jKaarlehto/ComfyUI-Route-Probe",
+      "files": [
+        "https://github.com/jKaarlehto/ComfyUI-Route-Probe"
+      ],
+      "install_type": "git-clone",
+      "description": "Compare a custom HTTP route and a workflow job on ComfyUI."
+    },
+    {
+      "author": "Jeffrey A. Brick",
+      "title": "ComfyUI-UCLA-News-Video",
+      "reference": "https://github.com/jbrick2070/ComfyUI-UCLA-News-Video",
+      "files": [
+        "https://github.com/jbrick2070/ComfyUI-UCLA-News-Video"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom nodes: UCLA news/events → sanitized cinematic video with LTX-2.3, TTS, and background music"
+    },
+    {
+      "author": "IONdream-Prods",
+      "title": "comfyui-ion-reroute",
+      "reference": "https://github.com/IONdream-Prods/ComfyUI-ION-Reroute",
+      "files": [
+        "https://github.com/IONdream-Prods/ComfyUI-ION-Reroute"
+      ],
+      "install_type": "git-clone",
+      "description": "Move rgthree reroute sockets to the selected edges and tint the node to match its cable in ComfyUI Nodes 2.0."
+    },
+    {
+      "author": "hypereikon-lab",
+      "title": "comfyui-model-control",
+      "reference": "https://github.com/hypereikon-lab/ComfyUI-Model-Control",
+      "files": [
+        "https://github.com/hypereikon-lab/ComfyUI-Model-Control"
+      ],
+      "install_type": "git-clone",
+      "description": "Allowlist-only model lifecycle control for remote ComfyUI runtimes"
+    },
+    {
+      "author": "gnmeles",
+      "title": "Workflow Stamp (Filename + JSON)",
+      "reference": "https://github.com/gnmeles/ComfyUI-Workflow-Stamp",
+      "files": [
+        "https://github.com/gnmeles/ComfyUI-Workflow-Stamp"
+      ],
+      "install_type": "git-clone",
+      "description": "Stamps every ComfyUI output with the workflow name, project and time, and saves a matching .workflow.json."
+    },
+    {
+      "author": "darkil",
+      "title": "Breeze",
+      "reference": "https://github.com/pytraveler/ComfyUI-Breeze",
+      "files": [
+        "https://github.com/pytraveler/ComfyUI-Breeze"
+      ],
+      "install_type": "git-clone",
+      "description": "Frontend extensions to read and navigate ComfyUI graphs, connect distant nodes, collect workflow notes, and compare and restore edited fields."
+    },
+    {
+      "author": "cubeearthworld",
+      "title": "Workflow Sync (LLM x ComfyUI)",
+      "reference": "https://github.com/CubeEarthWorld/comfyui_workflow_sync",
+      "files": [
+        "https://github.com/CubeEarthWorld/comfyui_workflow_sync"
+      ],
+      "install_type": "git-clone",
+      "description": "Collaborate on a single ComfyUI workflow with an LLM agent through the official Comfy MCP: shared UI/API files, live screen sync and conflict handling."
+    },
+    {
+      "author": "crsm5192",
+      "title": "Aaalice QuickGroupManager Subgraph Patch",
+      "reference": "https://github.com/crsm5192/ComfyUI-Aaalice-QuickGroup-Subgraph-Patch",
+      "files": [
+        "https://github.com/crsm5192/ComfyUI-Aaalice-QuickGroup-Subgraph-Patch"
+      ],
+      "install_type": "git-clone",
+      "description": "Installable subgraph support extension for Aaalice QuickGroupManager"
+    },
+    {
+      "author": "ComfyUI Workflow Architect contributors",
+      "title": "comfyui-workflow-architect",
+      "reference": "https://github.com/wei-boop312/Comfyui-",
+      "files": [
+        "https://github.com/wei-boop312/Comfyui-"
+      ],
+      "install_type": "git-clone",
+      "description": "Draft-first workflow planning, validation, and Manager-assisted dependency recovery for ComfyUI"
+    },
+    {
+      "author": "comfy",
+      "title": "Comfy Compatibility Nodes",
+      "reference": "https://github.com/Comfy-Org/ComfyCompatibilityNodes",
+      "files": [
+        "https://github.com/Comfy-Org/ComfyCompatibilityNodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Nodes 2.0-safe replacements for custom nodes, offered to the user until each pack ships a fix."
+    },
+    {
+      "author": "Cinderella-Man",
+      "title": "ComfyUI-GPU-Offload",
+      "reference": "https://github.com/Cinderella-Man/ComfyUI-GPU-Offload",
+      "files": [
+        "https://github.com/Cinderella-Man/ComfyUI-GPU-Offload"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI keeps the part of a model that does not fit your card in your other cards' memory instead of system RAM. No nodes, no workflow changes."
+    },
+    {
+      "author": "chridictions",
+      "title": "Subgraph IO Organizer",
+      "reference": "https://github.com/chridictions/ComfyUI-subgraph_io_organizer",
+      "files": [
+        "https://github.com/chridictions/ComfyUI-subgraph_io_organizer"
+      ],
+      "install_type": "git-clone",
+      "description": "Rearrange ComfyUI subgraph inputs, outputs and promoted widgets by drag and drop. Every instance updates, links stay connected and widget values stay put."
+    },
+    {
+      "author": "BeeeFX",
+      "title": "BAT Model Finder",
+      "reference": "https://github.com/BeeeFX/ComfyUI-BAT-ModelFinder",
+      "files": [
+        "https://github.com/BeeeFX/ComfyUI-BAT-ModelFinder"
+      ],
+      "install_type": "git-clone",
+      "description": "🦇 Model Finder: reconnects a workflow's missing models to the files you already have. Fixes exact matches in one click, ranks close ones (precision, quant, version) with the reasons. Offline, undoable, never moves files."
+    },
+    {
+      "author": "barney-tearspell",
+      "title": "Cable Management for ComfyUI",
+      "reference": "https://github.com/vtokic/comfyui-cable-management",
+      "files": [
+        "https://github.com/vtokic/comfyui-cable-management"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI has spaghetti issues. Cable management for the node graph: daisy-chained links, PCB-style routing, ribbon cables, and proper right-to-left wrapping support."
+    },
+    {
+      "author": "arlozen",
+      "title": "comfyui-safe-media-previewer",
+      "reference": "https://github.com/Cyber05CC/comfyui-safe-video-previewer",
+      "files": [
+        "https://github.com/Cyber05CC/comfyui-safe-video-previewer"
+      ],
+      "install_type": "git-clone",
+      "description": "A custom node package to preview image and video tensors using custom binary serialization and local client-side rendering."
+    },
+    {
+      "author": "arlozen",
+      "title": "comfyui-video-post-processing",
+      "reference": "https://github.com/Cyber05CC/comfyui-video-post-processing",
+      "files": [
+        "https://github.com/Cyber05CC/comfyui-video-post-processing"
+      ],
+      "install_type": "git-clone",
+      "description": "A ComfyUI custom node package providing advanced video post-processing, transitions, frame-rate speed controls, and overlays."
+    },
+    {
+      "author": "arberghfghh",
+      "title": "LoRA Lab",
+      "reference": "https://github.com/arberghfghh/comfyui-lora-lab",
+      "files": [
+        "https://github.com/arberghfghh/comfyui-lora-lab"
+      ],
+      "install_type": "git-clone",
+      "description": "A friendly app for your own ComfyUI: compare LoRAs side by side, characters, tag library, reference images, try-on, upscale and background removal."
+    },
+    {
+      "author": "123jimin-comfy",
+      "title": "comfyui-disk-cache",
+      "reference": "https://github.com/123jimin-comfy/ComfyUI-DiskCache",
+      "files": [
+        "https://github.com/123jimin-comfy/ComfyUI-DiskCache"
+      ],
+      "install_type": "git-clone",
+      "description": "Configurable local model-file cache for ComfyUI"
+    },
+    {
+      "author": "modsignal-dev",
+      "title": "ComfyUI ModSignal Guard",
+      "id": "comfyui-modsignal-guard",
+      "reference": "https://github.com/modsignal-dev/ComfyUI-ModSignal-Guard",
+      "files": [
+        "https://github.com/modsignal-dev/ComfyUI-ModSignal-Guard"
+      ],
+      "install_type": "git-clone",
+      "description": "Pre-generation cross-modal safety guard (prompt + up to 6 ref images) and post-generation visual screening nodes for ComfyUI powered by ModSignal (46 disentangled risk signals, built-in policy presets, and zero heavy dependencies)."
+    },
+    {
+      "author": "BeatAPI",
+      "title": "Veo 3.1 for ComfyUI by BeatAPI",
+      "reference": "https://github.com/BeatAPI/comfyui-google-flow",
+      "files": [
+        "https://github.com/BeatAPI/comfyui-google-flow"
+      ],
+      "install_type": "git-clone",
+      "description": "Submit a paid Veo 3.1 Lite or Fast video job from a prompt and optional first frame, or resume an existing task by ID. Requires a BeatAPI key."
+    },
+    {
+      "author": "BeatAPI",
+      "title": "BeatAPI Image & Video (Muse 2, Seedance, Kling, Nano Banana)",
+      "id": "comfyui-beatapi",
+      "reference": "https://github.com/BeatAPI/comfyui-beatapi",
+      "files": [
+        "https://github.com/BeatAPI/comfyui-beatapi"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate images and videos from text or input images, upload images, and resume tasks by ID. Uses a paid BeatAPI key from the environment and a live model list with an offline fallback. No extra pip dependencies."
+    },
+    {
+      "author": "alphadl",
+      "title": "ComfyUI Mesh Repair",
+      "reference": "https://github.com/alphadl/ComfyUI-MeshRepair",
+      "files": [
+        "https://github.com/alphadl/ComfyUI-MeshRepair"
+      ],
+      "install_type": "git-clone",
+      "description": "TRIMESH topology inspection, optional exact cleanup on a copy, JSON evidence reports and an explicit ready/needs_review/failed gate. Uses Mesh Repair MCP's Python engine without a server or GPU. Geometry cleanup belongs before UV wrapping and texturing."
+    },
+    {
+      "author": "sinogate-hq",
+      "title": "ComfyUI-SinoGate",
+      "id": "comfyui-sinogate",
+      "reference": "https://github.com/sinogate-hq/ComfyUI-SinoGate",
+      "files": [
+        "https://github.com/sinogate-hq/ComfyUI-SinoGate"
+      ],
+      "install_type": "git-clone",
+      "description": "Official ComfyUI custom nodes for SinoGate & Shenkongdu: Seedream 5.5 / Qwen-Image 3.0 image generation, Seedance 2.0 / Wan 3.0 video generation (T2V & I2V), and DeepSeek V4.1 / Qwen4 prompt enhancement."
+    },
+    {
+      "author": "flatkey-ai",
+      "title": "ComfyUI-Flatkey",
+      "id": "comfyui-flatkey",
+      "reference": "https://github.com/flatkey-ai/ComfyUI-Flatkey",
+      "files": [
+        "https://github.com/flatkey-ai/ComfyUI-Flatkey"
+      ],
+      "install_type": "git-clone",
+      "description": "Pictures and clips with Nano Banana 3, GPT Image 2.6, Gemini, Seedream, Seedance, Kling, MiniMax H3, Wan and Grok through one API key of Flatkey, an AI infrastructure platform billed per use without a subscription. Makes and edits pictures, turns text, frames or reference pictures into video, and asks chat models. The last picture of a clip is an output, so the next clip can start from it."
+    },
+    {
+      "author": "Vovala14",
+      "title": "Jopa",
+      "id": "jopa",
+      "reference": "https://github.com/Vovala14/Jopa",
+      "files": [
+        "https://github.com/Vovala14/Jopa"
+      ],
+      "install_type": "git-clone",
+      "description": "Turn the ComfyUI workflow you just ran into a local GUI with one command. Jopa serves a form at /jopa/ with just the controls you choose and runs on your own ComfyUI server. Accepts saved workflows, API exports and ComfyUI PNGs. No model weights or pip packages included."
+    },
+    {
+      "author": "lonecatone23",
+      "title": "ComfyUI LC123 Nodes",
+      "id": "ComfyUI_LC123_nodes",
+      "reference": "https://github.com/lonecatone23/ComfyUI_LC123_nodes",
+      "files": [
+        "https://github.com/lonecatone23/ComfyUI_LC123_nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Workflow building blocks: model optimizer (picks the quant and speed-ups for your machine), sampler configure, sigma curves, prompt builder, image FX (skin, sharpen, tone and color match, lighting, film looks), pipes, switches, sliders and metadata saving."
+    },
+    {
+      "author": "lonecatone23",
+      "title": "ComfyUI LC Audio_Video Nodes",
+      "id": "ComfyUI_LC_AV_nodes",
+      "reference": "https://github.com/lonecatone23/ComfyUI_LC_AV_nodes",
+      "files": [
+        "https://github.com/lonecatone23/ComfyUI_LC_AV_nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Video and audio nodes: load and save video, MiniMax H3 tools (extend, voice, face pass, color carry), audio EQ, volume, cleanup and leveling, AV pipe. Companion to LC123."
+    },
+    {
+      "author": "lonecatone23",
+      "title": "ComfyUI LC MaskMaker Nodes",
+      "id": "ComfyUI_LC_MaskMaker_nodes",
+      "reference": "https://github.com/lonecatone23/ComfyUI_LC_MaskMaker_nodes",
+      "files": [
+        "https://github.com/lonecatone23/ComfyUI_LC_MaskMaker_nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Masks and detailing: Smart Detailer (SAM 3), Segment Anything, person masks, mask refine, background removal, outpaint, image blend, depth and normal maps, RelayVSR upscale. Models load on demand. Companion to LC123."
+    },
+    {
+      "author": "lonecatone23",
+      "title": "ComfyUI LC Vision Nodes",
+      "id": "ComfyUI_LC_Vision_nodes",
+      "reference": "https://github.com/lonecatone23/ComfyUI_LC_Vision_nodes",
+      "files": [
+        "https://github.com/lonecatone23/ComfyUI_LC_Vision_nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Qwen-VL GGUF vision nodes: captioning, prompt writing and multi-image reference in one call, with a loader that stays resident or unloads on demand. Includes the Vision Assistant sidebar. Companion to LC123."
+    },
+    {
+      "author": "lonecatone23",
+      "title": "ComfyUI LC ModelBuilder Nodes",
+      "id": "ComfyUI_LC_ModelBuilder_nodes",
+      "reference": "https://github.com/lonecatone23/ComfyUI_LC_ModelBuilder_nodes",
+      "files": [
+        "https://github.com/lonecatone23/ComfyUI_LC_ModelBuilder_nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Model building: Krea 2 block merge, LoRA block scan, edit and merge, model quantize (fp8, int8, nvfp4, GGUF), checkpoint and LoRA savers, face variety scorer. Companion to LC123."
+    },
+    {
+      "author": "lingozhi",
+      "title": "ComfyUI-Scenepond",
+      "id": "comfyui-scenepond",
+      "reference": "https://github.com/lingozhi/ComfyUI-Scenepond",
+      "files": [
+        "https://github.com/lingozhi/ComfyUI-Scenepond"
+      ],
+      "install_type": "git-clone",
+      "description": "Official ComfyUI video, keyframe image, and script-director nodes for Scenepond API: Seedance 2.5 voiced video, HappyWan 45s lip-sync long takes, 4K scene-preserving SKU retouch (Nano Banana 3, Seedream 5.5), free local IMAGE upload, and last_frame multi-shot chaining."
+    },
+    {
+      "author": "magichourhq",
+      "title": "Magic Hour",
+      "id": "magic-hour",
+      "reference": "https://github.com/magichourhq/comfyui-magic-hour",
+      "files": [
+        "https://github.com/magichourhq/comfyui-magic-hour"
+      ],
+      "install_type": "git-clone",
+      "description": "Official Magic Hour nodes for video, image and voice: image to video, text to video, talking photo, lip sync, face swap, video translation, subtitles, image generation and editing, upscaling, background removal and text to speech. Cloud API: needs your own Magic Hour API key and spends Magic Hour credits; no local model or GPU."
+    },
+    {
+      "author": "lod-io",
+      "title": "ComfyUI CLōD Nodes",
+      "id": "clod",
+      "reference": "https://github.com/lod-io/comfyui-clod",
+      "files": [
+        "https://github.com/lod-io/comfyui-clod"
+      ],
+      "install_type": "git-clone",
+      "description": "Generate video and images through the CLōD API with one key: Seedance 2.5/2.6, Kling 4.0, MiniMax H3, Veo 3.1, LTX 2.5, Wan 3.0, FLUX.2, Seedream 5.5, GPT Image 2.6 and Nano Banana. Requires a CLōD API key."
+    },
+    {
+      "author": "SparkRay",
+      "title": "SparkRay Cloud Nodes (comfyui-sparkray)",
+      "id": "comfyui-sparkray",
+      "reference": "https://github.com/sparkray-ai/comfyui-sparkray",
+      "files": [
+        "https://github.com/sparkray-ai/comfyui-sparkray"
+      ],
+      "install_type": "git-clone",
+      "description": "Run hosted Seedance, Kling, Wan, MiniMax H3, FLUX, Nano Banana, GPT Image, and Suno models inside ComfyUI without local GPUs. Zero extra pip dependencies; quotes exact USD cost before every paid run and enforces a per-run spending limit. Requires a SparkRay API key."
+    },
+    {
+      "author": "HotAPI",
+      "title": "HotAPI for ComfyUI (Seedance 2.6, Wan 3.0, Seedream 5.5)",
+      "reference": "https://github.com/Dikese411980/ComfyUI-HotAPI",
+      "files": [
+        "https://github.com/Dikese411980/ComfyUI-HotAPI"
+      ],
+      "install_type": "git-clone",
+      "description": "Pay-as-you-go API nodes for Seedance 2.6 T2V/I2V, Wan 3.0 Video, Wan 2.7 I2V, and Seedream 5.5 T2I/Edit with automatic image upload. Requires a HotAPI key."
+    },
+    {
+      "author": "Imagera",
+      "title": "Imagera",
+      "reference": "https://github.com/alexadams6ix/comfyui-imagera",
+      "files": [
+        "https://github.com/alexadams6ix/comfyui-imagera"
+      ],
+      "install_type": "git-clone",
+      "description": "Nine nodes that run hosted picture, video, voice, music and 3D models through the Imagera API: Seedream, Seedance, HappyWan, Kling, FLUX, ElevenLabs and others. Each model shows its own settings, and every run has a price limit. Needs an API key: runs are paid, and a key of the type Test answers with sample files for free."
+    },
+    {
+      "author": "AthrunChen",
+      "title": "Ainestra Cloud Multimodal Nodes for ComfyUI",
+      "id": "comfyui-ainestra-nodes",
+      "reference": "https://github.com/AthrunChen/comfyui-ainestra-nodes",
+      "files": [
+        "https://github.com/AthrunChen/comfyui-ainestra-nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "Zero-dependency ComfyUI custom nodes for LLM prompt enhancement, OpenAI-compatible image generation (IMAGE tensor), pre-flight video cost estimation, async video rendering, and live public model pricing via Ainestra Cloud."
+    },
+    {
+      "author": "DropRouter",
+      "title": "DropRouter",
+      "id": "comfyui-droprouter",
+      "reference": "https://github.com/JaredStivala/comfyui-droprouter",
+      "files": [
+        "https://github.com/JaredStivala/comfyui-droprouter"
+      ],
+      "install_type": "git-clone",
+      "description": "Text, image and video from hosted models with one DropRouter API key. Five nodes: text (with images), image, edit image, video and image to video. The model menus are a live list, and each image or video has a price limit. Needs a DropRouter key: runs are paid from a prepaid balance."
+    },
+    {
+      "author": "FastGPU",
+      "title": "GPU Rent Cost",
+      "id": "gpu-rent-cost",
+      "reference": "https://github.com/founden-bot/ComfyUI-GPU-Rent-Cost",
+      "files": [
+        "https://github.com/founden-bot/ComfyUI-GPU-Rent-Cost"
+      ],
+      "install_type": "git-clone",
+      "description": "Shows what a batch of video clips (Wan 2.2, LTX 2.5), images (Z-Image Turbo) or LoRA training steps costs on each rented cloud GPU at today's prices, and how long it takes. Enter the time of your own last run to fit it to your workflow. No API key, no account, no pip dependencies."
+    },
+    {
+      "author": "mskiller",
+      "title": "Ziggart Nodes",
+      "id": "ziggart-nodes",
+      "reference": "https://github.com/mskiller/Ziggart-Nodes",
+      "files": [
+        "https://github.com/mskiller/Ziggart-Nodes"
+      ],
+      "install_type": "git-clone",
+      "description": "78 custom nodes for ComfyUI: Local GGUF, Zero-Install Portable Magnitude SSD-Tiered MoE & OpenAI-Compatible VLMs (27 Krea2 templates, streaming Review & Free Chat Gate, Batch Folder Captioner), high-speed 700MB+ YAML/TXT Wildcards & Krea2 Prompt Director, Self-Healing Detailer, BEN/BEN2/BEN3 Background Removal, WeVisOne-VL Detector, Direct3D-V3 & 3D VRM Avatar/Mocap Studio, and Unlimited-SVG Vectorization."
+    },
+    {
+      "author": "Cherry API",
+      "title": "Cherry API",
+      "id": "comfyui-cherry-api",
+      "reference": "https://github.com/baseco/comfyui-cherry-api",
+      "files": [
+        "https://github.com/baseco/comfyui-cherry-api"
+      ],
+      "install_type": "git-clone",
+      "description": "Run Zimage ($0.01/img up to 1536x1536), LTX text/image-to-video + video extension ($0.01/s SD, $0.02/s HD), Cherry Video V2 synced audio-video ($0.03/s SD, $0.06/s HD across 7 aspect ratios), and Qwen 3.8 prompt/chat nodes inside ComfyUI without local VRAM limits. Pure Python requests nodes with idempotent job retries and $0.00 billing on failed media runs."
+    },
+    {
+      "author": "Pipe5linger",
+      "title": "ComfyUI Dataset Workstation",
+      "id": "comfyui-dataset-workstation",
+      "reference": "https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation",
+      "files": [
+        "https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation"
+      ],
+      "install_type": "git-clone",
+      "description": "Model-agnostic ComfyUI custom-node suite, deterministic 5-tier 2,275-pose/wardrobe matrix sequencer, dual-channel prompt/caption compiler, CPU InsightFace biometric culling gate, and FastAPI Curation Studio (:8886) for building balanced character LoRA datasets (Flux, SDXL, Illustrious, Z-Image-Turbo)."
+    },
+    {
+      "author": "SuCicada",
+      "title": "ComfyUI Character Consistency Prompts",
+      "reference": "https://github.com/SuCicada/comfyui-character-consistency",
+      "files": [
+        "https://github.com/SuCicada/comfyui-character-consistency"
+      ],
+      "install_type": "git-clone",
+      "description": "Trait-locked anime character prompt nodes: define a character once, keep hair/eyes/outfit/accessories stable across generations. Danbooru and natural-language modes, weighted identity tags plus anti-drift negatives, no extra model or LLM needed."
+    },
+    {
+      "author": "SUSSYEATING",
+      "title": "ComfyUI GLM-Image",
+      "id": "comfyui-glm-image",
+      "reference": "https://github.com/SUSSYEATING/ComfyUI-GLM-Image",
+      "files": [
+        "https://github.com/SUSSYEATING/ComfyUI-GLM-Image"
+      ],
+      "install_type": "git-clone",
+      "description": "Native ComfyUI DynamicVRAM custom nodes for zai-org/GLM-Image and SUSSYEATING/GLM-Image-ConvRot (INT8, INT6, INT4 & BF16), supporting T2I, Image Edit, Multi-Subject/Style Transfer, and reusable AR Prior generation."
+    },
+    {
+      "author": "SUSSYEATING",
+      "title": "ComfyUI Cosmos3",
+      "id": "comfyui-cosmos3",
+      "reference": "https://github.com/SUSSYEATING/ComfyUI-Cosmos3",
+      "files": [
+        "https://github.com/SUSSYEATING/ComfyUI-Cosmos3"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom nodes for NVIDIA Cosmos3 (Edge, Nano, Super) with native single-file ConvRot (INT8, INT6, INT4) support via comfy-kitchen and pure-PyTorch Cosmos3-Edge VLM Reasoning (<think> & VQA)."
+    },
+    {
+      "author": "SUSSYEATING",
+      "title": "ComfyUI Show-o",
+      "id": "comfyui-show-o",
+      "reference": "https://github.com/SUSSYEATING/ComfyUI-Show-o",
+      "files": [
+        "https://github.com/SUSSYEATING/ComfyUI-Show-o"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom nodes for Show-o (512x512 T2I, Inpaint, Extrapolate, Understanding) and Show-o2 (1.5B / 1.5B-HQ T2I & Understanding) with BF16 and native ConvRot (INT8, INT6, INT4) support."
+    },
+    {
+      "author": "SUSSYEATING",
+      "title": "ComfyUI BAGEL ConvRot",
+      "id": "comfyui-bagel-convrot",
+      "reference": "https://github.com/SUSSYEATING/ComfyUI-BAGEL-ConvRot",
+      "files": [
+        "https://github.com/SUSSYEATING/ComfyUI-BAGEL-ConvRot"
+      ],
+      "install_type": "git-clone",
+      "description": "Native ComfyUI DynamicVRAM custom nodes for BAGEL-7B-MoT and BAGEL-7B-MoT-Turbo with ConvRot (INT8, INT6, INT4) and BF16 support across T2I, Image Edit, Multi-Ref, Understanding, and Interleaved modes."
+    },
+    {
+      "author": "SUSSYEATING",
+      "title": "ComfyUI Janus ConvRot",
+      "id": "comfyui-janus-convrot",
+      "reference": "https://github.com/SUSSYEATING/ComfyUI-Janus-ConvRot",
+      "files": [
+        "https://github.com/SUSSYEATING/ComfyUI-Janus-ConvRot"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom nodes for DeepSeek Janus-1.3B and Janus-Pro with native ConvRot (INT8, INT6, INT4) and BF16 support, transformers 5.x compatibility, 384x384 T2I, KV-cached Image Understanding / VQA, and EN/ZH chat."
+    },
+    {
+      "author": "API Canvas",
+      "title": "API Canvas (Cloud Multimodal Video, Image & Audio)",
+      "id": "comfyui-api-canvas",
+      "reference": "https://github.com/apicanvas-dev/comfyui-api-canvas",
+      "files": [
+        "https://github.com/apicanvas-dev/comfyui-api-canvas"
+      ],
+      "install_type": "git-clone",
+      "description": "Cloud multimodal AI nodes for 600+ text/image-to-video, 2K/4K video upscale, commercial image, and music/audio generation endpoints via API Canvas (https://apihuabu.cc/?lang=en). Features live route health discovery, direct ComfyUI IMAGE tensor upload, and instant 0-second auto-refund on failed or rejected jobs. Pay-as-you-go; requires an API Canvas key."
+    },
+    {
+      "author": "Suprsonic",
+      "title": "ComfyUI-Suprsonic (Video Download, Transcripts, Watch, Ad Breakdown & Scrape)",
+      "id": "comfyui-suprsonic",
+      "reference": "https://github.com/founden-bot/ComfyUI-Suprsonic",
+      "files": [
+        "https://github.com/founden-bot/ComfyUI-Suprsonic"
+      ],
+      "install_type": "git-clone",
+      "description": "Five zero-dependency custom nodes for downloading YouTube, TikTok, Instagram Reels, Facebook, and X videos straight to ComfyUI input/, extracting transcripts and SRT subtitles, watching video frames, breaking down ads, and scraping webpages on cloud GPU servers (RunPod, Modal, Vast.ai, AWS) without datacenter IP blocks. Requires a Suprsonic API key (25 free credits, no card)."
+    },
+    {
+      "author": "Matchy Labs",
+      "title": "Wan 2.2 Cloud Generate (Matchy Labs)",
+      "id": "comfyui-wan22-cloud",
+      "reference": "https://github.com/abcxz/comfyui-wan22-cloud",
+      "files": [
+        "https://github.com/abcxz/comfyui-wan22-cloud"
+      ],
+      "install_type": "git-clone",
+      "description": "Zero-dependency ComfyUI node for cloud Wan 2.2 text-to-video (50 clips for $5, optional natural-camera LoRA, MATCHY_API_KEY env support) via https://studio.matchylabs.xyz, plus a local Wan 2.2 workflow."
+    },
+    {
+      "author": "Matchy Labs",
+      "title": "Matchy Enhance (AI Video Realism)",
+      "id": "comfyui-matchy-enhance",
+      "reference": "https://github.com/abcxz/comfyui-matchy-enhance",
+      "files": [
+        "https://github.com/abcxz/comfyui-matchy-enhance"
+      ],
+      "install_type": "git-clone",
+      "description": "Remove the plastic AI look frame-for-frame on Wan 2.2, LTX-2.5, HunyuanVideo, and Kling outputs inside ComfyUI (VAEDecode IMAGE frames or VHS_VideoCombine/MP4 files). Uses MATCHY_ENHANCE_KEY env var, HTTPS-only downloads, and atomic output writes via https://studio.matchylabs.xyz/enhance."
+    },
+    {
+      "author": "nytrek",
+      "title": "NodeSnitch",
+      "reference": "https://github.com/nytrek/nodesnitch",
+      "files": [
+        "https://github.com/nytrek/nodesnitch"
+      ],
+      "install_type": "git-clone",
+      "description": "A security tab for the sidebar. It shows what each extension does on your computer: the sites it contacts, the programs it runs, the files and passwords it opens, the packages it installs and the models that run code, with the line of code behind each thing. It only watches: it blocks nothing, makes no connections and has no dependencies."
+    },
+    {
+      "author": "TrueOpen",
+      "title": "TrueOpen",
+      "id": "trueopen",
+      "reference": "https://github.com/TrueOpen/ComfyUI-TrueOpen",
+      "files": [
+        "https://github.com/TrueOpen/ComfyUI-TrueOpen"
+      ],
+      "install_type": "git-clone",
+      "description": "Official TrueOpen nodes for cloud image-to-video (Wan 2.2, 480p and 720p) and text-to-image (Illustrious XL 2.0) through the TrueOpen API. Runs in the cloud with no local model or GPU needed; uses only libraries that ship with ComfyUI. Needs a TrueOpen API key; each video and image is billed."
+    },
+    {
+      "author": "Orvado",
+      "title": "ComfyUI-Orvado",
+      "id": "orvado",
+      "reference": "https://github.com/SwiftAdviser/ComfyUI-Orvado",
+      "files": [
+        "https://github.com/SwiftAdviser/ComfyUI-Orvado"
+      ],
+      "install_type": "git-clone",
+      "description": "ComfyUI custom nodes for Orvado AI Gateway — Kling 4.0, MAGI-2, Seedance 2.6, Runway Gen-4.5 video generation and GPT Image 2.6, Nano Banana 3 image generation."
+    },
+    {
+      "author": "Penumbrill",
+      "title": "ComfyUI-H3-OpeningGuard",
+      "reference": "https://github.com/Penumbrill/ComfyUI-H3-OpeningGuard",
+      "files": [
+        "https://github.com/Penumbrill/ComfyUI-H3-OpeningGuard"
+      ],
+      "install_type": "git-clone",
+      "description": "H3 Opening Guard Universal reduces local bright patches on decoded video continuations, including H3 Motion Context Trim outputs. Also includes an optional MiniMax H3 Director opening-grade bypass and seam check."
+    },
+    {
+      "author": "ModelTunnel",
+      "title": "ComfyUI-ModelTunnel",
+      "reference": "https://github.com/himodeltunnelai/ComfyUI-ModelTunnel",
+      "files": [
+        "https://github.com/himodeltunnelai/ComfyUI-ModelTunnel"
+      ],
+      "install_type": "git-clone",
+      "description": "Official ComfyUI nodes for Seedream 5.0 Flash/5.5, Seedance 2.0 Mini, Veo 3.1, and GPT-Image via one ModelTunnel API key (https://modeltunnel.ai)."
+    },
+    {
+      "author": "CChusky",
+      "title": "ComfyUI-WildcardBridge (Pool Source)",
+      "reference": "https://github.com/CChusky/ComfyUI-WildcardBridge",
+      "files": [
+        "https://github.com/CChusky/ComfyUI-WildcardBridge"
+      ],
+      "install_type": "git-clone",
+      "description": "Pool Source node: register {A|B|C} or line-based pools in memory as __name__ placeholders for ComfyUI Dynamic Prompts, no wildcard files."
+    },
+    {
+      "author": "1ouxilisi",
+      "title": "ComfyUI-Storyboard",
+      "reference": "https://github.com/1ouxilisi/comfyui-storyboard",
+      "files": [
+        "https://github.com/1ouxilisi/comfyui-storyboard"
+      ],
+      "install_type": "git-clone",
+      "description": "Split a script or novel chapter into a shot list (shot size, camera move, duration, Chinese prompt) and export it as CSV. Two nodes, pure Python standard library, no dependencies."
+    },
+    {
+      "author": "mintdotgg",
+      "title": "Mint Free 3D Models",
+      "id": "comfyui-mint-3d-models",
+      "reference": "https://github.com/mintdotgg/ComfyUI-Mint-3D-Models",
+      "files": [
+        "https://github.com/mintdotgg/ComfyUI-Mint-3D-Models"
+      ],
+      "install_type": "git-clone",
+      "description": "One node that finds a free CC0 3D model by name and downloads it as GLB for the Preview 3D and Load 3D nodes, with a preview image. The library has more than 9,000 models: most were made with AI by Mint, others by Poly Haven, Kenney, Quaternius and the Smithsonian. No account, key or extra Python packages."
+    },
+    {
+      "author": "victorjones2027",
+      "title": "ComfyUI-Renderzy (MiniMax H3, HappyWan & Wan 3.0 Cloud Video)",
+      "id": "comfyui-renderzy",
+      "reference": "https://github.com/victorjones2027/ComfyUI-Renderzy",
+      "files": [
+        "https://github.com/victorjones2027/ComfyUI-Renderzy"
+      ],
+      "install_type": "git-clone",
+      "description": "Cloud AI video and image nodes for MiniMax H3, HappyWan (48kHz native audio), Wan 3.0 (US/EU), Qwen Image, and Seedream 5.5 via pay-per-clip API (T2V & First-Frame I2V for 8-16GB VRAM setups)."
     },
     {
       "author": "ntdviet",
