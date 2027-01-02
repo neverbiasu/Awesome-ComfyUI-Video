@@ -64224,6 +64224,28 @@
       "description": "Cloud AI video and image nodes for MiniMax H3, HappyWan (48kHz native audio), Wan 3.0 (US/EU), Qwen Image, and Seedream 5.5 via pay-per-clip API (T2V & First-Frame I2V for 8-16GB VRAM setups)."
     },
     {
+      "author": "66code-cc",
+      "title": "ComfyUI OpenAI Image Relay",
+      "id": "comfyui-openai-image-relay",
+      "reference": "https://github.com/66code-cc/ComfyUI-OpenAI-Image-Relay",
+      "files": [
+        "https://github.com/66code-cc/ComfyUI-OpenAI-Image-Relay"
+      ],
+      "install_type": "git-clone",
+      "description": "Universal ComfyUI custom nodes for OpenAI-compatible /v1/images/generations & /v1/images/edits gateways (GPT Image 2.6, Nano Banana 3, Seedream 5.5) with mask inpainting, batch tensors, and env-var API key safety."
+    },
+    {
+      "author": "lang-d",
+      "title": "ComfyUI_Dousha",
+      "id": "comfyui-dousha",
+      "reference": "https://github.com/lang-d/ComfyUI_Dousha",
+      "files": [
+        "https://github.com/lang-d/ComfyUI_Dousha"
+      ],
+      "install_type": "git-clone",
+      "description": "Zero-dependency ComfyUI node for the Dousha video API (Seedance 2.6/2.5/2.0, HappyWan, Pixverse V7, Muse2, Topaz Video Upscale). Submits POST /v1/videos, polls task status, and downloads the output MP4. Requires DOUSHA_API_KEY."
+    },
+    {
       "author": "ntdviet",
       "title": "ntdviet/comfyui-ext",
       "reference": "https://github.com/ntdviet/comfyui-ext",

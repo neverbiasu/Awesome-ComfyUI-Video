@@ -9241,6 +9241,19 @@
       "description": "Cloud AI video and image nodes for MiniMax H3, HappyWan (48kHz native audio), Wan 3.0 (US/EU), Qwen Image, and Seedream 5.5 via pay-per-clip API (T2V & First-Frame I2V for 8-16GB VRAM setups).",
       "stars": 0,
       "author_account_age_days": 0
+    },
+    {
+      "author": "lang-d",
+      "title": "ComfyUI_Dousha",
+      "id": "comfyui-dousha",
+      "reference": "https://github.com/lang-d/ComfyUI_Dousha",
+      "files": [
+        "https://github.com/lang-d/ComfyUI_Dousha"
+      ],
+      "install_type": "git-clone",
+      "description": "Zero-dependency ComfyUI node for the Dousha video API (Seedance 2.6/2.5/2.0, HappyWan, Pixverse V7, Muse2, Topaz Video Upscale). Submits POST /v1/videos, polls task status, and downloads the output MP4. Requires DOUSHA_API_KEY.",
+      "stars": 0,
+      "author_account_age_days": 0
     }
   ]
 }
